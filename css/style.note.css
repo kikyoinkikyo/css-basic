@@ -913,6 +913,63 @@ button:focus-visible {
     --stroke-slide-nav
   ); /* 화살표 선의 두께 (피그마: Stroke 두께) */
 }
+/* HTML 관계 · 바로 위 부모 .main / 바로 아래 자식 .sw-promo-banner / 같은 부모를 둔 형제 .main의 다른 섹션들 */
+.promo-banner {
+  margin: 72px 0 0; /* 배너 위에 72px 간격을 둠 */
+}
+/* HTML 관계 · 바로 위 부모 .swiper-slide / 바로 아래 자식 .banner-img 2개, .cont */
+.sw-promo-banner a {
+  position: relative; /* 양쪽 배너 이미지가 위치를 잡는 기준 */
+  width: 100%; /* 링크 너비를 부모 너비에 맞춤 (피그마: Fill container와 비슷) */
+  max-width: var(--layout-max); /* 링크 최대 너비 (피그마: Max width) */
+  margin: 0 auto; /* 링크를 가로 가운데에 배치 */
+  height: 160px; /* 배너 링크 높이 (피그마: H) */
+  display: flex; /* 이미지와 문구를 플렉스로 배치 (피그마: Auto Layout과 비슷) */
+  align-items: center; /* 문구를 세로 가운데에 배치 (피그마: Auto Layout 세로 정렬) */
+  justify-content: center; /* 문구를 가로 가운데에 배치 (피그마: Auto Layout 가로 정렬) */
+}
+/* HTML 관계 · 바로 위 부모 a / 바로 아래 자식 img / 같은 부모를 둔 형제 다른 .banner-img, .cont */
+.sw-promo-banner a .banner-img {
+  position: absolute; /* 이미지 영역을 링크 기준으로 자유롭게 배치 (피그마: Absolute position과 비슷) */
+  left: 0; /* 이미지 영역을 왼쪽 끝에 붙임 */
+  top: 0; /* 이미지 영역을 위쪽 끝에 붙임 */
+  width: 100%; /* 이미지 영역의 기본 너비를 링크 너비로 잡음 */
+  max-width: 24.5%; /* 이미지 영역 너비를 링크 너비의 24.5%까지로 제한 (피그마: Max width와 비슷) */
+  height: 100%; /* 이미지 영역 높이를 링크 높이에 맞춤 */
+  display: inline-block; /* 요소 유형을 지정함. 여기서는 절대 위치라 상자처럼 처리됨 */
+}
+/* HTML 관계 · 바로 위 부모 a / 바로 아래 자식 img / 같은 부모를 둔 형제 왼쪽 .banner-img, .cont */
+.sw-promo-banner a .banner-img.right {
+  left: auto; /* 공통 이미지 규칙의 왼쪽 고정 위치를 해제 */
+  right: 0; /* 오른쪽 이미지를 링크 오른쪽 끝에 붙임 */
+}
+/* HTML 관계 · 바로 위 부모 .banner-img / 바로 아래 자식과 같은 부모를 둔 형제 없음 */
+.sw-promo-banner a .banner-img img {
+  width: 100%; /* 이미지 너비를 부모에 맞춤 */
+  height: 100%; /* 이미지 높이를 부모에 맞춤 */
+  object-fit: cover; /* 비율을 유지하며 영역을 채우고 넘치는 부분을 자름 (피그마: 이미지 Fill과 비슷) */
+}
+/* HTML 관계 · 바로 위 부모 a / 바로 아래 자식 strong, p / 같은 부모를 둔 형제 .banner-img 2개 */
+.sw-promo-banner a .cont {
+  padding: 0 30%; /* 문구 영역 좌우에 링크 너비의 30%씩 안쪽 여백을 둠 (피그마: Padding과 비슷) */
+  text-align: center; /* 문구를 가운데 정렬 (피그마: Text align) */
+}
+/* HTML 관계 · 바로 위 부모 .cont / 바로 아래 자식 요소 없음 / 같은 부모를 둔 형제 p */
+.sw-promo-banner a .cont strong {
+  display: block; /* 제목을 한 줄을 차지하는 상자로 배치 */
+  font-size: 28px; /* 제목 글자 크기 (피그마: Font size) */
+  font-weight: var(--fw-extrabold); /* 제목 글자 굵기 (피그마: Font weight) */
+  letter-spacing: -0.02em; /* 제목 글자 사이 간격을 좁힘 (피그마: Letter spacing) */
+  line-height: var(--lh-tight); /* 제목의 줄 높이 (피그마: Line height) */
+}
+/* HTML 관계 · 바로 위 부모 .cont / 바로 아래 자식 일부 슬라이드의 br / 같은 부모를 둔 형제 strong */
+.sw-promo-banner a .cont p {
+  margin-top: var(--space-2); /* 제목과 설명 사이 위쪽 간격 */
+  font-size: 18px; /* 설명 글자 크기 (피그마: Font size) */
+  font-weight: 700; /* 설명 글자 굵기 (피그마: Font weight) */
+  letter-spacing: -0.02em; /* 설명 글자 사이 간격을 좁힘 (피그마: Letter spacing) */
+  line-height: var(--lh-tight); /* 설명의 줄 높이 (피그마: Line height) */
+}
 /* main styling end */
 
 /* ========================================
@@ -922,9 +979,70 @@ button:focus-visible {
 
 /* 사이트 하단 푸터 전체 */
 /* HTML 관계 · 바로 위 부모 .wrap / 바로 아래 자식 footer / 같은 부모를 둔 형제 .header, .main */
+/* footer styling start */
 .footer {
-  width: 100%; /* 화면 너비 전체 사용 */
-  background-color: violet; /* 임시 배경 색상 */
+  width: 100%; /* 부모 너비 전체 사용 */
+  background-color: aliceblue; /* 푸터 배경에 연한 파란색을 채움 (피그마: Fill) */
 }
-
 /* footer styling end */
+
+/* study modal */
+/* HTML 관계 · 바로 위 부모 body / 바로 아래 자식 .modal-inner / 같은 부모를 둔 형제 .wrap */
+.modal {
+  position: fixed; /* 스크롤해도 화면에 고정 */
+  left: 0; /* 화면 왼쪽 끝에 붙임 */
+  top: 0; /* 화면 위쪽 끝에 붙임 */
+  width: 100%; /* 화면 너비 전체를 덮음 */
+  height: 100%; /* 화면 높이 전체를 덮음 */
+  background-color: rgba(0, 0, 0, 0.6); /* 뒤쪽 화면이 비치도록 검은색을 60% 불투명도로 채움 (피그마: Fill 불투명도) */
+  z-index: 999; /* 겹칠 때 모달이 다른 요소 위에 보이도록 순서를 지정 */
+  overflow-y: auto; /* 내용이 넘칠 때 모달 영역 안에서 세로 스크롤 가능 */
+  overscroll-behavior: contain; /* 모달 스크롤이 끝에 도달해도 뒤쪽 페이지로 스크롤이 이어지지 않게 함 */
+}
+/* HTML 관계 · 바로 위 부모 body / 바로 아래 자식 .modal-inner / 같은 부모를 둔 형제 .wrap / 닫을 때 JS가 .modal에 .close를 붙임 */
+.modal.close {
+  display: none; /* 닫힌 모달을 화면과 배치에서 숨김 */
+}
+/* HTML 관계 · 바로 위 부모 .modal / 바로 아래 자식 strong, p, a, .modal-close / 같은 부모를 둔 형제 없음 */
+.modal-inner {
+  position: absolute; /* 모달 배경 영역을 기준으로 상자의 위치를 지정 (피그마: Absolute position과 비슷) */
+  left: 50%; /* 상자의 왼쪽을 모달 너비의 절반 지점에 놓음 */
+  top: 50%; /* 상자의 위쪽을 모달 높이의 절반 지점에 놓음 */
+  transform: translate(-50%, -50%); /* 상자 자체 너비와 높이의 절반만큼 왼쪽·위로 옮겨 가운데에 맞춤 */
+  width: 400px; /* 모달 상자 너비 (피그마: W) */
+  background-color: #f3f3fa; /* 모달 상자 배경색 (피그마: Fill) */
+  padding: 8px 16px; /* 상자 위아래 8px, 좌우 16px 안쪽 여백 (피그마: Padding) */
+  display: flex; /* 모달 내용을 플렉스로 배치 (피그마: Auto Layout과 비슷) */
+  flex-direction: column; /* 내용을 위에서 아래로 쌓음 (피그마: Auto Layout 세로 방향) */
+  align-items: center; /* 내용을 가로 가운데에 배치 (피그마: Auto Layout 가로 정렬) */
+}
+/* HTML 관계 · 바로 위 부모 .modal-inner / 바로 아래 자식 요소 없음 / 같은 부모를 둔 형제 p, a, .modal-close */
+.modal-inner strong {
+  width: 100%; /* 제목 영역 너비를 부모에 맞춤 (피그마: Fill container와 비슷) */
+  font-size: 24px; /* 제목 글자 크기 (피그마: Font size) */
+  font-weight: 700; /* 제목 글자 굵기 (피그마: Font weight) */
+  text-align: center; /* 제목을 가로 가운데에 정렬 (피그마: Text align) */
+  margin-bottom: 8px; /* 제목 아래에 8px 간격을 둠 */
+}
+/* HTML 관계 · 바로 위 부모 .modal-inner / 바로 아래 자식 요소 없음 / 같은 부모를 둔 형제 strong, a, .modal-close */
+.modal-inner p {
+  font-size: 18px; /* 본문 글자 크기 (피그마: Font size) */
+  margin-bottom: 20px; /* 본문 아래에 20px 간격을 둠 */
+}
+/* HTML 관계 · 바로 위 부모 .modal-inner / 바로 아래 자식 요소 없음 / 같은 부모를 둔 형제 strong, p, .modal-close */
+.modal-inner a {
+  display: flex; /* 링크 문구를 플렉스로 배치 (피그마: Auto Layout과 비슷) */
+  align-items: center; /* 문구를 세로 가운데에 배치 (피그마: Auto Layout 세로 정렬) */
+  justify-content: center; /* 문구를 가로 가운데에 배치 (피그마: Auto Layout 가로 정렬) */
+  padding: 4px 8px; /* 링크 위아래 4px, 좌우 8px 안쪽 여백 (피그마: Padding) */
+  background-color: rgba(26, 26, 26, 0.12); /* 링크 배경에 반투명한 어두운 색을 채움 (피그마: Fill 불투명도) */
+  border: 1px solid #3d3d43; /* 링크 둘레에 1px 실선을 그림 (피그마: Stroke) */
+  font-weight: 500; /* 링크 글자 굵기 (피그마: Font weight) */
+  margin-bottom: 4px; /* 링크 아래에 4px 간격을 둠 */
+  border-radius: 999px; /* 링크 양 끝을 둥글게 만듦 (피그마: Corner radius) */
+}
+/* HTML 관계 · 바로 위 부모 .modal-inner / 바로 아래 자식 요소 없음 / 같은 부모를 둔 형제 strong, p, a */
+.modal-inner .modal-close {
+  font-size: 18px; /* 닫기 글자 크기 (피그마: Font size) */
+  font-weight: 800; /* 닫기 글자 굵기 (피그마: Font weight) */
+}
