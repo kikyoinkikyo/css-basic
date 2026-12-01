@@ -970,6 +970,82 @@ button:focus-visible {
   letter-spacing: -0.02em; /* 설명 글자 사이 간격을 좁힘 (피그마: Letter spacing) */
   line-height: var(--lh-tight); /* 설명의 줄 높이 (피그마: Line height) */
 }
+/* HTML 관계 · 바로 위 부모 .sw-promo-banner / 바로 아래 자식 .swiper-pagination, .rolling / 같은 부모를 둔 형제 .swiper-wrapper */
+.sw-promo-banner .page-btn {
+  position: absolute; /* 배너 위에 조작 영역을 겹쳐 배치 (피그마: Absolute position과 비슷) */
+  left: 50%; /* 조작 영역의 왼쪽을 배너 너비의 절반 지점에 놓음 */
+  bottom: 0; /* 조작 영역을 배너 아래쪽 끝에 붙임 */
+  transform: translate(-50%); /* 조작 영역 자체 너비의 절반만큼 왼쪽으로 옮겨 가로 가운데에 맞춤 */
+  width: 100%; /* 조작 영역 너비를 배너 너비에 맞춤 (피그마: Fill container와 비슷) */
+  max-width: var(--layout-max); /* 조작 영역이 기본 콘텐츠 너비보다 넓어지지 않게 함 (피그마: Max width) */
+  z-index: 5; /* 겹칠 때 조작 영역이 슬라이드 위에 보이도록 순서를 지정 */
+  display: flex; /* 페이지 번호와 재생 버튼 영역을 가로로 나란히 배치 (피그마: 가로 Auto Layout) */
+  justify-content: flex-end; /* 페이지 번호와 재생 버튼 영역을 오른쪽 끝에 모음 (피그마: Auto Layout 가로 정렬) */
+  gap: 2px; /* 페이지 번호와 재생 버튼 영역 사이에 2px 간격을 둠 (피그마: Auto Layout - Gap) */
+}
+/* HTML 관계 · 바로 위 부모 .page-btn / 바로 아래 자식 Swiper가 만드는 .swiper-pagination-current, .swiper-pagination-total / 같은 부모를 둔 형제 .rolling */
+.sw-promo-banner .page-btn .swiper-pagination {
+  position: static; /* 페이지 번호 상자를 배치 순서에 따라 버튼 옆에 놓음 */
+  width: auto; /* 페이지 번호 상자 너비를 숫자와 좌우 여백에 맞춤 (피그마: Hug contents와 비슷) */
+  /* width: fit-content; */
+  /* display: inline-flex; */
+  height: 24px; /* 페이지 번호 상자 높이를 24px로 지정 (피그마: H) */
+  line-height: 24px; /* 한 줄인 페이지 번호의 줄 높이를 상자 높이와 맞춰 세로 가운데에 보이게 함 (피그마: Line height) */
+  padding: 0 var(--space-2); /* 페이지 번호 상자 좌우에만 안쪽 여백을 둠 (피그마: Padding) */
+  background-color: rgba(0, 0, 0, 0.5); /* 배너가 비치도록 검은색을 50% 불투명도로 채움 (피그마: Fill 불투명도) */
+  gap: 3px; /* Flex처럼 자식 사이 간격을 지원하는 배치에서 숫자 사이에 3px 간격을 둠 (피그마: Auto Layout - Gap) */
+  font-size: 12px; /* 페이지 번호 글자 크기를 12px로 지정 (피그마: Font size) */
+  font-weight: 700; /* 페이지 번호 글자를 굵게 표시 (피그마: Font weight) */
+  color: #d6d6e2; /* 페이지 번호의 기본 글자색을 밝은 회색으로 지정 (피그마: 텍스트 Fill) */
+}
+/* HTML 관계 · 바로 위 부모 .swiper-pagination / 바로 아래 자식 요소 없음 / 같은 부모를 둔 형제 .swiper-pagination-total / Swiper가 생성 */
+.sw-promo-banner .page-btn .swiper-pagination .swiper-pagination-current {
+  color: var(--color-white); /* 현재 페이지 숫자를 흰색으로 표시 (피그마: 텍스트 Fill) */
+}
+/* HTML 관계 · 바로 위 부모 .page-btn / 바로 아래 자식 .icon-pg-play / 같은 부모를 둔 형제 .swiper-pagination */
+.sw-promo-banner .page-btn .rolling {
+  height: 24px; /* 버튼 영역 높이를 페이지 번호 상자와 같은 24px로 지정 (피그마: H) */
+  background-color: rgba(0, 0, 0, 0.5); /* 배너가 비치도록 검은색을 50% 불투명도로 채움 (피그마: Fill 불투명도) */
+  padding: 0 8px; /* 버튼 영역 좌우에만 8px 안쪽 여백을 둠 (피그마: Padding) */
+  display: flex; /* 버튼을 정렬할 수 있도록 Flex 배치를 적용 (피그마: Auto Layout과 비슷) */
+  align-items: center; /* 버튼을 영역의 세로 가운데에 배치 (피그마: Auto Layout 세로 정렬) */
+  justify-content: center; /* 버튼을 영역의 가로 가운데에 배치 (피그마: Auto Layout 가로 정렬) */
+}
+/* HTML 관계 · 바로 위 부모 .rolling / 바로 아래 자식 .stop, .play / 같은 부모를 둔 형제 없음 */
+.sw-promo-banner .page-btn .rolling .icon-pg-play {
+  display: flex; /* 버튼 안의 아이콘 상자를 가로 방향으로 배치 (피그마: 가로 Auto Layout) */
+  align-items: center; /* 아이콘 상자를 버튼의 세로 가운데에 배치 (피그마: Auto Layout 세로 정렬) */
+  justify-content: center; /* 아이콘 상자를 버튼의 가로 가운데에 배치 (피그마: Auto Layout 가로 정렬) */
+  width: 12px; /* 버튼 너비를 12px로 지정 (피그마: W) */
+  height: 12px; /* 버튼 높이를 12px로 지정 (피그마: H) */
+}
+/* HTML 관계 · 바로 위 부모 .icon-pg-play, .stop 또는 .play / .stop과 .play는 서로 형제이고 바로 아래에 span이 있음 / 안쪽 span의 바로 아래 자식은 svg이고 형제 없음 */
+.sw-promo-banner .page-btn .rolling .icon-pg-play span {
+  display: flex; /* 각 상자 안의 요소를 정렬할 수 있도록 Flex 배치를 적용 (피그마: Auto Layout과 비슷) */
+  align-items: center; /* 안쪽 span이나 svg를 상자의 세로 가운데에 배치 (피그마: Auto Layout 세로 정렬) */
+  justify-content: center; /* 안쪽 span이나 svg를 상자의 가로 가운데에 배치 (피그마: Auto Layout 가로 정렬) */
+  width: 100%; /* 아이콘을 감싼 span의 너비를 부모 너비에 맞춤 (피그마: Fill container와 비슷) */
+  height: 100%; /* 아이콘을 감싼 span의 높이를 부모 높이에 맞춤 (피그마: Fill container와 비슷) */
+}
+/* HTML 관계 · 바로 위 부모 .play 안의 svg / 바로 아래 자식과 같은 부모를 둔 형제 없음 */
+.sw-promo-banner .page-btn .rolling .icon-pg-play span path {
+  fill: var(--color-white); /* 재생 아이콘의 삼각형 안을 흰색으로 채움 (피그마: Fill) */
+}
+/* HTML 관계 · 바로 위 부모 .stop 안의 svg / 바로 아래 자식 없음 / 같은 부모를 둔 형제 다른 rect */
+.sw-promo-banner .page-btn .rolling .icon-pg-play span rect {
+  fill: var(--color-white); /* 일시정지 아이콘의 두 막대 안을 흰색으로 채움 (피그마: Fill) */
+}
+
+/* HTML 관계 · 바로 위 부모 .icon-pg-play / 바로 아래 자식 span / 같은 부모를 둔 형제 .play */
+.sw-promo-banner .page-btn .rolling .icon-pg-play .stop {
+  /* display: none; */
+}
+
+/* HTML 관계 · 바로 위 부모 .icon-pg-play / 바로 아래 자식 span / 같은 부모를 둔 형제 .stop */
+.sw-promo-banner .page-btn .rolling .icon-pg-play .play {
+  display: none; /* 처음에는 재생 아이콘을 숨기고 자리도 차지하지 않게 함 */
+}
+
 /* main styling end */
 
 /* ========================================
@@ -994,7 +1070,12 @@ button:focus-visible {
   top: 0; /* 화면 위쪽 끝에 붙임 */
   width: 100%; /* 화면 너비 전체를 덮음 */
   height: 100%; /* 화면 높이 전체를 덮음 */
-  background-color: rgba(0, 0, 0, 0.6); /* 뒤쪽 화면이 비치도록 검은색을 60% 불투명도로 채움 (피그마: Fill 불투명도) */
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.6
+  ); /* 뒤쪽 화면이 비치도록 검은색을 60% 불투명도로 채움 (피그마: Fill 불투명도) */
   z-index: 999; /* 겹칠 때 모달이 다른 요소 위에 보이도록 순서를 지정 */
   overflow-y: auto; /* 내용이 넘칠 때 모달 영역 안에서 세로 스크롤 가능 */
   overscroll-behavior: contain; /* 모달 스크롤이 끝에 도달해도 뒤쪽 페이지로 스크롤이 이어지지 않게 함 */
@@ -1008,7 +1089,10 @@ button:focus-visible {
   position: absolute; /* 모달 배경 영역을 기준으로 상자의 위치를 지정 (피그마: Absolute position과 비슷) */
   left: 50%; /* 상자의 왼쪽을 모달 너비의 절반 지점에 놓음 */
   top: 50%; /* 상자의 위쪽을 모달 높이의 절반 지점에 놓음 */
-  transform: translate(-50%, -50%); /* 상자 자체 너비와 높이의 절반만큼 왼쪽·위로 옮겨 가운데에 맞춤 */
+  transform: translate(
+    -50%,
+    -50%
+  ); /* 상자 자체 너비와 높이의 절반만큼 왼쪽·위로 옮겨 가운데에 맞춤 */
   width: 400px; /* 모달 상자 너비 (피그마: W) */
   background-color: #f3f3fa; /* 모달 상자 배경색 (피그마: Fill) */
   padding: 8px 16px; /* 상자 위아래 8px, 좌우 16px 안쪽 여백 (피그마: Padding) */
@@ -1035,7 +1119,12 @@ button:focus-visible {
   align-items: center; /* 문구를 세로 가운데에 배치 (피그마: Auto Layout 세로 정렬) */
   justify-content: center; /* 문구를 가로 가운데에 배치 (피그마: Auto Layout 가로 정렬) */
   padding: 4px 8px; /* 링크 위아래 4px, 좌우 8px 안쪽 여백 (피그마: Padding) */
-  background-color: rgba(26, 26, 26, 0.12); /* 링크 배경에 반투명한 어두운 색을 채움 (피그마: Fill 불투명도) */
+  background-color: rgba(
+    26,
+    26,
+    26,
+    0.12
+  ); /* 링크 배경에 반투명한 어두운 색을 채움 (피그마: Fill 불투명도) */
   border: 1px solid #3d3d43; /* 링크 둘레에 1px 실선을 그림 (피그마: Stroke) */
   font-weight: 500; /* 링크 글자 굵기 (피그마: Font weight) */
   margin-bottom: 4px; /* 링크 아래에 4px 간격을 둠 */
