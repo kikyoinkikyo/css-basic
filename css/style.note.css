@@ -975,9 +975,13 @@ button:focus-visible {
   position: absolute; /* 배너 위에 조작 영역을 겹쳐 배치 (피그마: Absolute position과 비슷) */
   left: 50%; /* 조작 영역의 왼쪽을 배너 너비의 절반 지점에 놓음 */
   bottom: 0; /* 조작 영역을 배너 아래쪽 끝에 붙임 */
-  transform: translate(-50%); /* 조작 영역 자체 너비의 절반만큼 왼쪽으로 옮겨 가로 가운데에 맞춤 */
+  transform: translate(
+    -50%
+  ); /* 조작 영역 자체 너비의 절반만큼 왼쪽으로 옮겨 가로 가운데에 맞춤 */
   width: 100%; /* 조작 영역 너비를 배너 너비에 맞춤 (피그마: Fill container와 비슷) */
-  max-width: var(--layout-max); /* 조작 영역이 기본 콘텐츠 너비보다 넓어지지 않게 함 (피그마: Max width) */
+  max-width: var(
+    --layout-max
+  ); /* 조작 영역이 기본 콘텐츠 너비보다 넓어지지 않게 함 (피그마: Max width) */
   z-index: 5; /* 겹칠 때 조작 영역이 슬라이드 위에 보이도록 순서를 지정 */
   display: flex; /* 페이지 번호와 재생 버튼 영역을 가로로 나란히 배치 (피그마: 가로 Auto Layout) */
   justify-content: flex-end; /* 페이지 번호와 재생 버튼 영역을 오른쪽 끝에 모음 (피그마: Auto Layout 가로 정렬) */
@@ -992,7 +996,12 @@ button:focus-visible {
   height: 24px; /* 페이지 번호 상자 높이를 24px로 지정 (피그마: H) */
   line-height: 24px; /* 한 줄인 페이지 번호의 줄 높이를 상자 높이와 맞춰 세로 가운데에 보이게 함 (피그마: Line height) */
   padding: 0 var(--space-2); /* 페이지 번호 상자 좌우에만 안쪽 여백을 둠 (피그마: Padding) */
-  background-color: rgba(0, 0, 0, 0.5); /* 배너가 비치도록 검은색을 50% 불투명도로 채움 (피그마: Fill 불투명도) */
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.5
+  ); /* 배너가 비치도록 검은색을 50% 불투명도로 채움 (피그마: Fill 불투명도) */
   gap: 3px; /* Flex처럼 자식 사이 간격을 지원하는 배치에서 숫자 사이에 3px 간격을 둠 (피그마: Auto Layout - Gap) */
   font-size: 12px; /* 페이지 번호 글자 크기를 12px로 지정 (피그마: Font size) */
   font-weight: 700; /* 페이지 번호 글자를 굵게 표시 (피그마: Font weight) */
@@ -1000,12 +1009,19 @@ button:focus-visible {
 }
 /* HTML 관계 · 바로 위 부모 .swiper-pagination / 바로 아래 자식 요소 없음 / 같은 부모를 둔 형제 .swiper-pagination-total / Swiper가 생성 */
 .sw-promo-banner .page-btn .swiper-pagination .swiper-pagination-current {
-  color: var(--color-white); /* 현재 페이지 숫자를 흰색으로 표시 (피그마: 텍스트 Fill) */
+  color: var(
+    --color-white
+  ); /* 현재 페이지 숫자를 흰색으로 표시 (피그마: 텍스트 Fill) */
 }
 /* HTML 관계 · 바로 위 부모 .page-btn / 바로 아래 자식 .icon-pg-play / 같은 부모를 둔 형제 .swiper-pagination */
 .sw-promo-banner .page-btn .rolling {
   height: 24px; /* 버튼 영역 높이를 페이지 번호 상자와 같은 24px로 지정 (피그마: H) */
-  background-color: rgba(0, 0, 0, 0.5); /* 배너가 비치도록 검은색을 50% 불투명도로 채움 (피그마: Fill 불투명도) */
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.5
+  ); /* 배너가 비치도록 검은색을 50% 불투명도로 채움 (피그마: Fill 불투명도) */
   padding: 0 8px; /* 버튼 영역 좌우에만 8px 안쪽 여백을 둠 (피그마: Padding) */
   display: flex; /* 버튼을 정렬할 수 있도록 Flex 배치를 적용 (피그마: Auto Layout과 비슷) */
   align-items: center; /* 버튼을 영역의 세로 가운데에 배치 (피그마: Auto Layout 세로 정렬) */
@@ -1029,11 +1045,15 @@ button:focus-visible {
 }
 /* HTML 관계 · 바로 위 부모 .play 안의 svg / 바로 아래 자식과 같은 부모를 둔 형제 없음 */
 .sw-promo-banner .page-btn .rolling .icon-pg-play span path {
-  fill: var(--color-white); /* 재생 아이콘의 삼각형 안을 흰색으로 채움 (피그마: Fill) */
+  fill: var(
+    --color-white
+  ); /* 재생 아이콘의 삼각형 안을 흰색으로 채움 (피그마: Fill) */
 }
 /* HTML 관계 · 바로 위 부모 .stop 안의 svg / 바로 아래 자식 없음 / 같은 부모를 둔 형제 다른 rect */
 .sw-promo-banner .page-btn .rolling .icon-pg-play span rect {
-  fill: var(--color-white); /* 일시정지 아이콘의 두 막대 안을 흰색으로 채움 (피그마: Fill) */
+  fill: var(
+    --color-white
+  ); /* 일시정지 아이콘의 두 막대 안을 흰색으로 채움 (피그마: Fill) */
 }
 
 /* HTML 관계 · 바로 위 부모 .icon-pg-play / 바로 아래 자식 span / 같은 부모를 둔 형제 .play */
@@ -1045,7 +1065,130 @@ button:focus-visible {
 .sw-promo-banner .page-btn .rolling .icon-pg-play .play {
   display: none; /* 처음에는 재생 아이콘을 숨기고 자리도 차지하지 않게 함 */
 }
+/* HTML 관계 · 부모 .main / 자식 h3, .container / 형제 .hero-sec, .main-quick-nav, .ai-digest, .promo-banner, 그 뒤의 section 여러 개 */
+.healing-travel {
+  position: relative; /* 현재 자리를 유지하고 절대 위치의 기준이 될 수 있음 */
+  width: 100%; /* 여행 코스 영역의 너비를 부모 너비에 맞춤 (피그마: Fill container와 비슷) */
+  max-width: var(
+    --layout-max
+  ); /* 여행 코스 영역이 기본 콘텐츠 너비보다 넓어지지 않게 함 (피그마: Max width) */
+  margin: 0 auto; /* 좌우 바깥 여백을 나눠 영역을 가운데 배치 */
+  padding: 72px 0 0; /* 영역 위쪽에만 72px 안쪽 여백을 둠 (피그마: Padding) */
+}
+/* HTML 관계 · 부모 .healing-travel / 자식 strong / 형제 .container */
+.healing-travel h3 {
+  font-size: var(
+    --fs-section
+  ); /* 영역 제목에 공통 섹션 제목 크기를 적용 (피그마: Font size) */
+  line-height: var(
+    --lh-title
+  ); /* 영역 제목의 줄 높이를 공통 제목 값으로 지정 (피그마: Line height) */
+  letter-spacing: var(
+    --ls-base
+  ); /* 영역 제목의 글자 사이 간격을 조금 좁힘 (피그마: Letter spacing) */
+  padding-bottom: var(
+    --space-8
+  ); /* 영역 제목 아래에 안쪽 여백을 둠 (피그마: Padding) */
+}
+/* HTML 관계 · 부모 h3 / 자식 없음 / 형제 없음 */
+.healing-travel h3 strong {
+  font-weight: var(
+    --fw-extrabold
+  ); /* 영역 제목 글자를 800 굵기로 표시 (피그마: Font weight) */
+}
+/* HTML 관계 · 부모 .healing-travel / 자식 .sw-healing-travel / 형제 h3 */
+.healing-travel .container {
+  position: relative; /* 현재 자리를 유지하고 절대 위치의 기준이 될 수 있음 */
+  width: 100%; /* 슬라이드를 감싸는 상자의 너비를 여행 코스 영역 너비에 맞춤 (피그마: Fill container와 비슷) */
+  text-align: center; /* 글자와 줄 안 요소를 가운데 정렬 (피그마: 텍스트 가운데 정렬과 비슷) */
+  overflow: hidden; /* 상자 밖으로 넘치는 내용을 숨김 (피그마: Clip content와 비슷) */
+}
+/* HTML 관계 · 부모 .container / 자식 .swiper-wrapper, .page-btn / 형제 없음 */
+.sw-healing-travel {
+}
+/* HTML 관계 · 부모 .swiper-wrapper / 자식 a, .icon-pg-heart-lg / 형제 .swiper-slide 여러 개 */
+.sw-healing-travel .swiper-slide {
+  position: relative; /* 좋아요 버튼 배치 기준을 카드로 잡음 */
+  width: 410px; /* 카드 너비를 410px로 지정 (피그마: W) */
+  height: 547px; /* 카드 높이를 547px로 지정 (피그마: H) */
+}
+/* HTML 관계 · 부모 .swiper-slide / 자식 svg / 형제 a */
+.sw-healing-travel .swiper-slide .icon-pg-heart-lg {
+  position: absolute; /* 카드 위에 좋아요 버튼을 겹쳐 배치 (피그마: Absolute position과 비슷) */
+  right: var(--space-3); /* 카드 오른쪽에서 공통 간격만큼 버튼을 안으로 띄움 */
+  top: var(--space-3); /* 카드 위쪽에서 공통 간격만큼 버튼을 아래로 띄움 */
+  width: 24px; /* 좋아요 버튼 너비를 24px로 지정 (피그마: W) */
+  height: 24px; /* 좋아요 버튼 높이를 24px로 지정 (피그마: H) */
+  z-index: 5; /* 좋아요 버튼을 카드 위에 표시 */
+  display: inline-flex; /* Flex로 버튼 안의 하트를 정렬 (피그마: Auto Layout과 비슷) */
+  align-items: center; /* 하트 그림을 버튼의 세로 가운데에 배치 (피그마: Auto Layout 세로 정렬) */
+  justify-content: center; /* 하트 그림을 버튼의 가로 가운데에 배치 (피그마: Auto Layout 가로 정렬) */
+}
+/* HTML 관계 · 부모 .icon-pg-heart-lg / 자식 path / 형제 없음 */
+.sw-healing-travel .swiper-slide .icon-pg-heart-lg svg {
+  width: 100%; /* 하트 그림의 너비를 버튼 너비에 맞춤 (피그마: Fill container와 비슷) */
+  height: 100%; /* 하트 그림의 높이를 버튼 높이에 맞춤 (피그마: Fill container와 비슷) */
+}
+/* HTML 관계 · 부모 svg / 자식 없음 / 형제 없음 */
+.sw-healing-travel .swiper-slide .icon-pg-heart-lg svg path {
+  stroke-width: 1.8px; /* 하트 테두리 선의 두께를 1.8px로 지정 (피그마: Stroke 두께) */
+}
 
+/* HTML 관계 · 부모 .swiper-slide / 자식 .healing-img, .tit / 형제 .icon-pg-heart-lg */
+.sw-healing-travel .swiper-slide a {
+  position: relative; /* 제목 영역 배치 기준을 링크로 잡음 */
+  display: block; /* 링크에 높이를 지정할 수 있게 함 */
+  height: 100%; /* 링크 높이를 카드 높이에 맞춤 (피그마: Fill container와 비슷) */
+  overflow: hidden; /* 링크 경계 밖으로 넘치는 이미지와 내용을 숨김 (피그마: Clip content와 비슷) */
+  border-radius: 16px; /* 링크 상자의 모서리를 16px만큼 둥글게 깎음 (피그마: Corner radius) */
+  text-align: left; /* 카드 안의 글자를 왼쪽에 맞춤 (피그마: 텍스트 왼쪽 정렬) */
+}
+/* HTML 관계 · 부모 .healing-img / 자식 없음 / 형제 없음 */
+.sw-healing-travel .swiper-slide a .healing-img img {
+  width: 100%; /* 이미지 너비를 .healing-img 상자의 너비에 맞춤 (피그마: Fill container와 비슷) */
+  height: 100%; /* 이미지 높이를 .healing-img 상자의 높이에 맞춤 (피그마: Fill container와 비슷) */
+}
+/* HTML 관계 · 부모 a / 자식 img / 형제 .tit */
+.sw-healing-travel .swiper-slide a .healing-img {
+  display: block; /* span에 너비·높이를 지정할 수 있게 함 */
+  width: 100%; /* 이미지를 감싼 상자 너비를 링크 너비에 맞춤 (피그마: Fill container와 비슷) */
+  height: 100%; /* 이미지를 감싼 상자 높이를 링크 높이에 맞춤 (피그마: Fill container와 비슷) */
+  object-fit: cover; /* 이미지 비율을 유지하며 상자를 채움. 현재 span에서는 효과 없음 (피그마: 이미지 Fill 모드와 비슷) */
+}
+/* HTML 관계 · 부모 a / 자식 strong / 형제 .healing-img */
+.sw-healing-travel .swiper-slide a .tit {
+  position: absolute; /* 카드 이미지 위에 제목 영역을 겹쳐 배치 (피그마: Absolute position과 비슷) */
+  left: 0; /* 제목 영역을 링크 왼쪽 끝에 붙임 */
+  bottom: 0; /* 제목 영역을 링크 아래쪽 끝에 붙임 */
+  width: 100%; /* 제목 영역 너비를 링크 너비에 맞춤 (피그마: Fill container와 비슷) */
+  height: 174px; /* 제목 영역 높이를 174px로 지정 (피그마: H) */
+}
+/* HTML 관계 · 부모 .tit / 자식 br / 형제 없음 */
+.sw-healing-travel .swiper-slide a .tit strong {
+  position: absolute; /* 제목 글자를 제목 영역에 겹쳐 배치 (피그마: Absolute position과 비슷) */
+  left: var(
+    --space-8
+  ); /* 제목 영역 왼쪽에서 공통 간격만큼 글자를 안으로 띄움 */
+  right: var(
+    --space-8
+  ); /* 제목 영역 오른쪽에서 공통 간격만큼 글자 상자의 끝을 안으로 띄움 */
+  bottom: 25px; /* 제목 영역 아래쪽에서 글자 상자를 25px 위로 띄움 */
+  font-size: var(
+    --fs-lg
+  ); /* 카드 제목에 공통 부제목 글자 크기를 적용 (피그마: Font size) */
+  font-weight: 500; /* 카드 제목 글자를 500 굵기로 표시 (피그마: Font weight) */
+  line-height: 28px; /* 카드 제목의 줄 높이를 28px로 지정 (피그마: Line height) */
+  letter-spacing: var(
+    --ls-base
+  ); /* 카드 제목의 글자 사이 간격을 조금 좁힘 (피그마: Letter spacing) */
+  color: var(
+    --color-white
+  ); /* 카드 제목 글자를 흰색으로 표시 (피그마: 텍스트 Fill) */
+}
+
+/* HTML 관계 · 부모 .sw-healing-travel / 자식 .swiper-button-prev, .swiper-button-next, .swiper-pagination / 형제 .swiper-wrapper */
+.sw-healing-travel .page-btn {
+}
 /* main styling end */
 
 /* ========================================

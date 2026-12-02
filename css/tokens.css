@@ -22,12 +22,13 @@
   --color-white-75: rgba(255, 255, 255, 0.75); /* 사진 위 부제목 */
   --color-white-50: rgba(255, 255, 255, 0.5); /* 사진 위 얇은 테두리 */
   --color-black-40: rgba(0, 0, 0, 0.4); /* 사진 위 원형 버튼 배경 */
+
   /* 키보드 포커스 테두리 */
   --color-focus: #000;
 
-  /* Color guide  */
+  /* Color guide */
   --color-primary-50: #236cf6;
-  --color-grey-70: #58585f;
+  --color-gray-70: #58585f;
 
   /* ---------- 글꼴 (font) ---------- */
   --font-base:
@@ -40,6 +41,7 @@
   --fs-sm: 14px; /* 작은 버튼 글자 */
   --fs-base: 16px; /* 본문 */
   --fs-lg: 20px; /* 메뉴, 부제목 */
+  --fs-section: 26px;
   --fs-display: 40px; /* 히어로 제목 */
 
   /* 글자 굵기 (font-weight) */
@@ -84,5 +86,5 @@
 
   /* ---------- 쌓임 순서 (z-index) ---------- */
   --z-dropdown: 10; /* 하위 메뉴, 언어 선택 목록 */
-  --z-header: 100;
+  --z-header: 110;
 }
