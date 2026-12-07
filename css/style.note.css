@@ -261,7 +261,7 @@ button:focus-visible {
 ======================================== */
 
 /* 메인 콘텐츠 전체 */
-/* HTML 관계 · 바로 위 부모 .wrap / 바로 아래 자식 .hero-sec, .main-quick-nav, .ai-digest, section 여러 개 / 같은 부모를 둔 형제 .header, .footer */
+/* HTML 관계 · 부모 .wrap / 자식 .hero-sec, .main-quick-nav, .ai-digest, .promo-banner, .healing-travel, .trend-travel, .ongoing-event, .main-event, section 2개 / 형제 .header, .footer */
 .main {
   width: 100%; /* 화면 너비 전체 사용 */
   /* margin-top: 90px; */
@@ -1300,7 +1300,7 @@ button:focus-visible {
   background-color: #3d3d43; /* 현재 표시 점을 짙은 회색으로 채움 (피그마: Fill) */
 }
 
-/* HTML 관계 · 부모 .main / 자식 .bg, .sw-trend-travel / 형제 .hero-sec, .main-quick-nav, .ai-digest, .promo-banner, .healing-travel, 뒤쪽 section 네 개 */
+/* HTML 관계 · 부모 .main / 자식 .bg, .sw-trend-travel / 형제 .hero-sec, .main-quick-nav, .ai-digest, .promo-banner, .healing-travel, .ongoing-event, .main-event, section 2개 */
 .trend-travel {
   position: relative; /* 안쪽 요소를 배치할 때 이 상자를 기준으로 삼음 */
   text-align: center; /* 글자를 가운데에 맞춤 (피그마: 텍스트 가운데 정렬) */
@@ -1321,7 +1321,7 @@ button:focus-visible {
     #ffdef6 105.84%
   ); /* 하늘색과 연보라색, 분홍색이 이어지는 배경을 만듦 (피그마: Linear gradient) */
 }
-/* HTML 관계 · 부모 .bg / 자식 요소 없음 / 형제 없음 */
+/* HTML 관계 · 부모 .bg / 자식 없음 / 형제 없음 */
 .trend-travel h3 {
   padding: 49px 0 0; /* 위쪽에 49px 안쪽 여백을 둠 (피그마: Padding) */
   font-size: var(--fs-section); /* 공통 섹션 제목 글자 크기를 적용 (피그마: Font size) */
@@ -1335,6 +1335,507 @@ button:focus-visible {
   z-index: 1; /* 슬라이드를 배경 앞에 놓음 */
 }
 
+/* HTML 관계 · 부모 .swiper-wrapper / 자식 a / 형제 .swiper-slide 15개 */
+.sw-trend-travel .swiper-slide {
+  width: 302px; /* 너비를 302px로 지정 (피그마: W) */
+  height: 410px; /* 높이를 410px로 지정 (피그마: H) */
+}
+/* HTML 관계 · 부모 .swiper-slide / 자식 .trend-img, .tit / 형제 없음 */
+.sw-trend-travel .swiper-slide a {
+  position: relative; /* 안쪽 요소를 배치할 때 이 상자를 기준으로 삼음 */
+  display: block; /* 요소를 한 덩어리로 놓아 너비나 높이를 지정할 수 있게 함 */
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  height: 100%; /* 높이를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  overflow: hidden; /* 상자 밖으로 넘치는 부분을 숨김 (피그마: Clip content) */
+  border-top-left-radius: var(--radius-full); /* 왼쪽 위 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  border-top-right-radius: var(--radius-full); /* 오른쪽 위 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  /* box-shadow: 0 0 20px rgba(26, 26, 26, 0.08); */
+  filter: drop-shadow(0 0 20px rgba(26, 26, 26, 0.08)); /* 요소의 보이는 모양을 따라 그림자를 넣음 (피그마: Drop shadow와 비슷) */
+}
+/* HTML 관계 · 부모 a / 자식 img / 형제 .tit */
+.sw-trend-travel .swiper-slide a .trend-img {
+  display: block; /* 요소를 한 덩어리로 놓아 너비나 높이를 지정할 수 있게 함 */
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  height: 302px; /* 높이를 302px로 지정 (피그마: H) */
+  overflow: hidden; /* 상자 밖으로 넘치는 부분을 숨김 (피그마: Clip content) */
+}
+/* HTML 관계 · 부모 .trend-img / 자식 없음 / 형제 없음 */
+.sw-trend-travel .swiper-slide a .trend-img img {
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  height: 100%; /* 높이를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  object-fit: cover; /* 사진 비율을 유지하며 상자를 꽉 채우고 넘치는 부분은 자름 (피그마: 이미지 Fill과 비슷) */
+}
+/* HTML 관계 · 부모 a / 자식 strong / 형제 .trend-img */
+.sw-trend-travel .swiper-slide a .tit {
+  position: relative; /* 안쪽 요소를 배치할 때 이 상자를 기준으로 삼음 */
+  height: 108px; /* 높이를 108px로 지정 (피그마: H) */
+  background-color: var(--color-white); /* 배경색을 공통 값으로 지정 (피그마: Fill) */
+  border-radius: 0 0 8px 8px; /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  overflow: hidden; /* 상자 밖으로 넘치는 부분을 숨김 (피그마: Clip content) */
+}
+/* HTML 관계 · 부모 .tit / 자식 br / 형제 없음 */
+.sw-trend-travel .swiper-slide a .tit strong {
+  position: absolute; /* 기준 상자 안에서 위치를 직접 지정 (피그마: Absolute position과 비슷) */
+  left: var(--space-6); /* 기준 상자의 왼쪽 끝에서 공통 간격만큼 떨어뜨림 */
+  right: var(--space-6); /* 기준 상자의 오른쪽 끝에서 공통 간격만큼 떨어뜨림 */
+  top: 50%; /* 기준 상자 높이의 절반 지점에 요소의 위쪽을 놓음 */
+  transform: translateY(-50%); /* 상자 자기 높이의 절반만큼 위로 옮겨 가운데에 맞춤 */
+  font-size: var(--fs-lg); /* 글자 크기를 공통 값으로 지정 (피그마: Font size) */
+  font-weight: var(--fw-semibold); /* 글자 굵기를 공통 값으로 지정 (피그마: Font weight) */
+  letter-spacing: var(--ls-base); /* 글자 사이 간격을 공통 값으로 지정 (피그마: Letter spacing) */
+  color: #3d3d43; /* 글자색을 #3d3d43로 지정 (피그마: Text fill) */
+  max-height: 60px; /* 최대 높이를 60px로 지정 (피그마: Max height) */
+  display: -webkit-box; /* 글을 여러 줄에서 자르기 위해 브라우저가 지원하는 배치 방식으로 바꿈 */
+  -webkit-box-orient: vertical; /* 여러 줄 자르기가 작동하도록 글을 세로 방향으로 쌓음 */
+  -webkit-line-clamp: 2; /* 글을 최대 2줄까지 보이게 함 (브라우저 호환용) */
+  line-clamp: 2; /* 글을 최대 2줄까지 보이게 함 */
+  overflow: hidden; /* 상자 밖으로 넘치는 부분을 숨김 (피그마: Clip content) */
+  text-overflow: ellipsis; /* 잘린 글 끝에 말줄임표를 표시하도록 설정 */
+}
+/* HTML 관계 · 부모 .sw-trend-travel / 자식 .swiper-button-prev, .swiper-button-next, .pagination-progress / 형제 .swiper-wrapper */
+.sw-trend-travel .page-btn {
+  position: relative; /* 안쪽 요소를 배치할 때 이 상자를 기준으로 삼음 */
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  max-width: var(--layout-max); /* 최대 너비를 공통 값으로 지정 (피그마: Max width) */
+  margin: 0 auto; /* 좌우 바깥 여백을 같게 해서 가운데에 놓음 */
+  padding: 0 0 var(--space-1); /* 안쪽 여백을 0 0 var(--space-1)로 지정 (피그마: Padding) */
+}
+/* HTML 관계 · 부모 .page-btn / 자식 .btn-pg-icon-full-xs / 형제 .swiper-button-next, .pagination-progress */
+.sw-trend-travel .page-btn .swiper-button-prev {
+  position: absolute; /* 기준 상자 안에서 위치를 직접 지정 (피그마: Absolute position과 비슷) */
+  right: 44px; /* 기준 상자의 오른쪽 끝에서 44px 떨어뜨림 */
+  left: auto; /* 왼쪽 위치 지정을 기본값으로 돌림 */
+  top: auto; /* 위쪽 위치 지정을 기본값으로 돌림 */
+  bottom: 0; /* 기준 상자의 아래쪽 끝에 붙임 */
+  width: 32px; /* 너비를 32px로 지정 (피그마: W) */
+  height: 32px; /* 높이를 32px로 지정 (피그마: H) */
+  margin: 0; /* 바깥 여백을 0로 지정 */
+}
+/* HTML 관계 · 부모 .page-btn / 자식 .btn-pg-icon-full-xs / 형제 .swiper-button-prev, .pagination-progress */
+.sw-trend-travel .page-btn .swiper-button-next {
+  position: absolute; /* 기준 상자 안에서 위치를 직접 지정 (피그마: Absolute position과 비슷) */
+  right: 0; /* 기준 상자의 오른쪽 끝에 붙임 */
+  top: auto; /* 위쪽 위치 지정을 기본값으로 돌림 */
+  bottom: 0; /* 기준 상자의 아래쪽 끝에 붙임 */
+  width: 32px; /* 너비를 32px로 지정 (피그마: W) */
+  height: 32px; /* 높이를 32px로 지정 (피그마: H) */
+  margin: 0; /* 바깥 여백을 0로 지정 */
+}
+/* HTML 관계 · 위치에 따라 관계가 달라짐. 부모 .swiper-button-prev / 자식 .icon-pg-chevron-xs.lt / 형제 없음 또는 부모 .swiper-button-next / 자식 .icon-pg-chevron-xs.rt / 형제 없음 */
+.sw-trend-travel .page-btn button {
+  width: 32px; /* 너비를 32px로 지정 (피그마: W) */
+  height: 32px; /* 높이를 32px로 지정 (피그마: H) */
+  border: 1px solid #949499; /* 테두리를 그음 (피그마: Stroke) */
+  border-radius: var(--radius-full); /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  background-color: var(--color-white); /* 배경색을 공통 값으로 지정 (피그마: Fill) */
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  align-items: center; /* 자식 요소를 세로 가운데에 맞춤 (피그마: Auto Layout - 세로 가운데) */
+  justify-content: center; /* 자식 요소를 가로 가운데에 맞춤 (피그마: Auto Layout - 가로 가운데) */
+}
+/* HTML 관계 · 부모 .btn-pg-icon-full-xs / 자식 svg / 형제 없음 */
+.sw-trend-travel .page-btn button span {
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  align-items: center; /* 자식 요소를 세로 가운데에 맞춤 (피그마: Auto Layout - 세로 가운데) */
+  justify-content: center; /* 자식 요소를 가로 가운데에 맞춤 (피그마: Auto Layout - 가로 가운데) */
+  width: 16px; /* 너비를 16px로 지정 (피그마: W) */
+  height: 16px; /* 높이를 16px로 지정 (피그마: H) */
+}
+/* HTML 관계 · 위치에 따라 관계가 달라짐. 부모 .icon-pg-chevron-xs.lt / 자식 path / 형제 없음 또는 부모 .icon-pg-chevron-xs.rt / 자식 path / 형제 없음 */
+.sw-trend-travel .page-btn button span svg {
+  width: 14px; /* 너비를 14px로 지정 (피그마: W) */
+  height: 14px; /* 높이를 14px로 지정 (피그마: H) */
+}
+/* HTML 관계 · 부모 svg / 자식 없음 / 형제 없음 */
+.sw-trend-travel .page-btn button span svg path {
+  stroke-width: var(--stroke-slide-nav); /* SVG 도형의 선 굵기를 공통 값으로 지정 (피그마: Stroke weight) */
+}
+/* HTML 관계 · 부모 .btn-pg-icon-full-xs / 자식 svg / 형제 없음 */
+.sw-trend-travel .page-btn button span.lt {
+  transform: rotate(90deg); /* 화살표를 90deg 돌림 (피그마: Rotation) */
+}
+/* HTML 관계 · 부모 .btn-pg-icon-full-xs / 자식 svg / 형제 없음 */
+.sw-trend-travel .page-btn button span.rt {
+  transform: rotate(-90deg); /* 화살표를 -90deg 돌림 (피그마: Rotation) */
+}
+
+/* HTML 관계 · 부모 .page-btn / 자식 .pagination-fraction, .swiper-pagination / 형제 .swiper-button-prev, .swiper-button-next */
+.sw-trend-travel .page-btn .pagination-progress {
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  align-items: center; /* 자식 요소를 세로 가운데에 맞춤 (피그마: Auto Layout - 세로 가운데) */
+  gap: var(--space-3); /* 자식 사이 간격을 공통 값으로 지정 (피그마: Auto Layout - Gap) */
+  height: 29px; /* 높이를 29px로 지정 (피그마: H) */
+  margin-top: 29px; /* 위쪽 바깥 여백을 29px로 지정 */
+}
+/* HTML 관계 · 부모 .pagination-progress / 자식 strong, span / 형제 .swiper-pagination */
+.sw-trend-travel .page-btn .pagination-progress .pagination-fraction {
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  background-color: #333; /* 배경색을 #333로 지정 (피그마: Fill) */
+  border-radius: var(--radius-full); /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  padding: 0 9px; /* 안쪽 여백을 0 9px로 지정 (피그마: Padding) */
+  font-size: 15px; /* 글자 크기를 15px로 지정 (피그마: Font size) */
+  font-weight: var(--fw-semibold); /* 글자 굵기를 공통 값으로 지정 (피그마: Font weight) */
+  line-height: 29px; /* 한 줄의 높이를 29px로 지정 (피그마: Line height) */
+  letter-spacing: normal; /* 글자 사이 간격을 글꼴 기본값으로 맞춤 */
+  text-align: center; /* 글자를 가운데에 맞춤 (피그마: 텍스트 정렬) */
+  color: #8e8e8e; /* 글자색을 #8e8e8e로 지정 (피그마: Text fill) */
+}
+/* HTML 관계 · 부모 .pagination-fraction / 자식 없음 / 형제 span */
+.sw-trend-travel .page-btn .pagination-progress .pagination-fraction strong {
+  color: var(--color-white); /* 글자색을 공통 값으로 지정 (피그마: Text fill) */
+  padding-right: 3px; /* 오른쪽 안쪽 여백을 3px로 지정 (피그마: Padding) */
+}
+/* HTML 관계 · 부모 .pagination-fraction / 자식 없음 / 형제 strong */
+.sw-trend-travel .page-btn .pagination-progress .pagination-fraction span {
+  color: #d6d6e2; /* 글자색을 #d6d6e2로 지정 (피그마: Text fill) */
+  padding-left: 3px; /* 왼쪽 안쪽 여백을 3px로 지정 (피그마: Padding) */
+}
+/* HTML 관계 · 부모 .pagination-progress / 자식 없음 / 형제 .pagination-fraction */
+.sw-trend-travel .page-btn .pagination-progress .swiper-pagination {
+  width: 120px; /* 너비를 120px로 지정 (피그마: W) */
+  height: 6px; /* 높이를 6px로 지정 (피그마: H) */
+  background-color: #eaeaea; /* 배경색을 #eaeaea로 지정 (피그마: Fill) */
+  border-radius: var(--radius-full); /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  position: relative; /* 안쪽 요소를 배치할 때 이 상자를 기준으로 삼음 */
+  overflow: hidden; /* 상자 밖으로 넘치는 부분을 숨김 (피그마: Clip content) */
+}
+/* HTML 관계 · HTML의 .swiper-pagination은 비어 있음. Swiper가 진행 막대를 만들면 부모는 .swiper-pagination, 자식과 형제는 없음 */
+.sw-trend-travel
+  .page-btn
+  .pagination-progress
+  .swiper-pagination
+  .swiper-pagination-progressbar-fill {
+  background-color: #474747; /* 배경색을 #474747로 지정 (피그마: Fill) */
+  border-radius: var(--radius-full); /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+}
+
+/* HTML 관계 · 부모 .main / 자식 h3, .more-view, .sw-ongoing-event / 형제 .hero-sec, .main-quick-nav, .ai-digest, .promo-banner, .healing-travel, .trend-travel, .main-event, section 2개 */
+.ongoing-event {
+  position: relative; /* 안쪽 요소를 배치할 때 이 상자를 기준으로 삼음 */
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  max-width: var(--layout-max); /* 최대 너비를 공통 값으로 지정 (피그마: Max width) */
+  margin: 72px auto 0; /* 좌우 바깥 여백을 같게 해서 가운데에 놓음 / 위쪽 여백도 지정 */
+  padding-top: 72px; /* 위쪽 안쪽 여백을 72px로 지정 (피그마: Padding) */
+  border-top: 1px solid #e9e9f4; /* 위쪽 테두리를 그음 (피그마: Stroke) */
+}
+/* HTML 관계 · 부모 .ongoing-event / 자식 strong / 형제 .more-view, .sw-ongoing-event */
+.ongoing-event h3 {
+  font-size: var(--fs-section); /* 글자 크기를 공통 값으로 지정 (피그마: Font size) */
+  line-height: var(--lh-title); /* 한 줄의 높이를 공통 값으로 지정 (피그마: Line height) */
+  letter-spacing: var(--ls-base); /* 글자 사이 간격을 공통 값으로 지정 (피그마: Letter spacing) */
+  padding-bottom: 32px; /* 아래쪽 안쪽 여백을 32px로 지정 (피그마: Padding) */
+}
+/* HTML 관계 · 부모 h3 / 자식 없음 / 형제 없음 */
+.ongoing-event h3 strong {
+  font-weight: var(--fw-extrabold); /* 글자 굵기를 공통 값으로 지정 (피그마: Font weight) */
+}
+
+/* HTML 관계 · 부모 .ongoing-event / 자식 .icon-pg-chevron-md.rt / 형제 h3, .sw-ongoing-event */
+.ongoing-event .more-view {
+  position: absolute; /* 기준 상자 안에서 위치를 직접 지정 (피그마: Absolute position과 비슷) */
+  right: 0; /* 기준 상자의 오른쪽 끝에 붙임 */
+  top: 77px; /* 기준 상자의 위쪽 끝에서 77px 떨어뜨림 */
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  align-items: center; /* 자식 요소를 세로 가운데에 맞춤 (피그마: Auto Layout - 세로 가운데) */
+  gap: var(--space-1); /* 자식 사이 간격을 공통 값으로 지정 (피그마: Auto Layout - Gap) */
+  font-size: 18px; /* 글자 크기를 18px로 지정 (피그마: Font size) */
+  font-weight: var(--fw-semibold); /* 글자 굵기를 공통 값으로 지정 (피그마: Font weight) */
+  line-height: 24px; /* 한 줄의 높이를 24px로 지정 (피그마: Line height) */
+  letter-spacing: normal; /* 글자 사이 간격을 글꼴 기본값으로 맞춤 */
+  color: #717171; /* 글자색을 #717171로 지정 (피그마: Text fill) */
+}
+/* HTML 관계 · 부모 .more-view / 자식 svg / 형제 없음 */
+.ongoing-event .more-view span {
+  width: 20px; /* 너비를 20px로 지정 (피그마: W) */
+  height: 20px; /* 높이를 20px로 지정 (피그마: H) */
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  align-items: center; /* 자식 요소를 세로 가운데에 맞춤 (피그마: Auto Layout - 세로 가운데) */
+  justify-content: center; /* 자식 요소를 가로 가운데에 맞춤 (피그마: Auto Layout - 가로 가운데) */
+}
+/* HTML 관계 · 부모 .icon-pg-chevron-md.rt / 자식 path / 형제 없음 */
+.ongoing-event .more-view span svg {
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  height: 100%; /* 높이를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+}
+/* HTML 관계 · 부모 svg / 자식 없음 / 형제 없음 */
+.ongoing-event .more-view span svg path {
+  stroke: #71717c; /* SVG 도형의 선 색을 #71717c로 지정 (피그마: Stroke) */
+  stroke-width: 2.3px; /* SVG 도형의 선 굵기를 2.3px로 지정 (피그마: Stroke weight) */
+}
+/* HTML 관계 · 부모 .more-view / 자식 svg / 형제 없음 */
+.ongoing-event .more-view span.rt {
+  transform: rotate(-90deg); /* 화살표를 -90deg 돌림 (피그마: Rotation) */
+}
+
+/* HTML 관계 · 부모 .ongoing-event / 자식 .swiper-wrapper, .swiper-button-prev, .swiper-button-next, .pagination-progress / 형제 h3, .more-view */
+.sw-ongoing-event {
+  position: static; /* 위치 기준을 따로 만들지 않고 요소를 기본 흐름에 둠 */
+}
+/* HTML 관계 · 부모 .swiper-wrapper / 자식 .card / 형제 .swiper-slide 11개 */
+.sw-ongoing-event .swiper-slide {
+  width: 302px; /* 너비를 302px로 지정 (피그마: W) */
+  text-align: left; /* 글자를 왼쪽에 맞춤 (피그마: 텍스트 정렬) */
+}
+/* HTML 관계 · 부모 .swiper-slide / 자식 .card-img, .card-title, .card-date / 형제 없음 */
+.sw-ongoing-event .swiper-slide a {
+  position: relative; /* 안쪽 요소를 배치할 때 이 상자를 기준으로 삼음 */
+  display: block; /* 요소를 한 덩어리로 놓아 너비나 높이를 지정할 수 있게 함 */
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+}
+/* HTML 관계 · 현재 선택자에 해당하는 요소 없음. HTML에는 a 안에 .card-img가 있고 그 안에 img가 있음 */
+.sw-ongoing-event .swiper-slide a .event-img {
+  display: block; /* 요소를 한 덩어리로 놓아 너비나 높이를 지정할 수 있게 함 */
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  height: 426px; /* 높이를 426px로 지정 (피그마: H) */
+  border-radius: 6px; /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  overflow: hidden; /* 상자 밖으로 넘치는 부분을 숨김 (피그마: Clip content) */
+}
+/* HTML 관계 · 현재 선택자에 해당하는 요소 없음. HTML에는 a 안에 .card-img가 있고 그 안에 img가 있음 */
+.sw-ongoing-event .swiper-slide a .event-img img {
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  height: 100%; /* 높이를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  object-fit: cover; /* 사진 비율을 유지하며 상자를 꽉 채우고 넘치는 부분은 자름 (피그마: 이미지 Fill과 비슷) */
+}
+/* HTML 관계 · 부모 .card / 자식 없음 / 형제 .card-img, .card-date */
+.sw-ongoing-event .swiper-slide a strong {
+  display: block; /* 요소를 한 덩어리로 놓아 너비나 높이를 지정할 수 있게 함 */
+  margin: 13px 0 8px; /* 바깥 여백을 13px 0 8px로 지정 */
+  font-size: var(--fs-lg); /* 글자 크기를 공통 값으로 지정 (피그마: Font size) */
+  font-weight: var(--fw-semibold); /* 글자 굵기를 공통 값으로 지정 (피그마: Font weight) */
+  line-height: 1.4; /* 한 줄의 높이를 1.4로 지정 (피그마: Line height) */
+  letter-spacing: var(--ls-base); /* 글자 사이 간격을 공통 값으로 지정 (피그마: Letter spacing) */
+  white-space: nowrap; /* 글자가 길어도 다음 줄로 넘기지 않음 */
+  overflow: hidden; /* 상자 밖으로 넘치는 부분을 숨김 (피그마: Clip content) */
+  text-overflow: ellipsis; /* 잘린 글 끝에 말줄임표를 표시하도록 설정 */
+}
+/* HTML 관계 · 현재 선택자에 해당하는 요소 없음. HTML에는 a 안의 .card-date가 있음 */
+.sw-ongoing-event .swiper-slide a .date {
+  display: block; /* 요소를 한 덩어리로 놓아 너비나 높이를 지정할 수 있게 함 */
+  line-height: 1; /* 한 줄의 높이를 1로 지정 (피그마: Line height) */
+  color: #58585f; /* 글자색을 #58585f로 지정 (피그마: Text fill) */
+}
+
+/* HTML 관계 · 부모 .sw-ongoing-event / 자식 .btn-pg-icon-full-xs / 형제 .swiper-wrapper, .swiper-button-next, .pagination-progress */
+.sw-ongoing-event .swiper-button-prev {
+  position: absolute; /* 기준 상자 안에서 위치를 직접 지정 (피그마: Absolute position과 비슷) */
+  right: 44px; /* 기준 상자의 오른쪽 끝에서 44px 떨어뜨림 */
+  left: auto; /* 왼쪽 위치 지정을 기본값으로 돌림 */
+  top: auto; /* 위쪽 위치 지정을 기본값으로 돌림 */
+  bottom: 0; /* 기준 상자의 아래쪽 끝에 붙임 */
+  width: 32px; /* 너비를 32px로 지정 (피그마: W) */
+  height: 32px; /* 높이를 32px로 지정 (피그마: H) */
+  margin: 0; /* 바깥 여백을 0로 지정 */
+}
+/* HTML 관계 · 부모 .sw-ongoing-event / 자식 .btn-pg-icon-full-xs / 형제 .swiper-wrapper, .swiper-button-prev, .pagination-progress */
+.sw-ongoing-event .swiper-button-next {
+  position: absolute; /* 기준 상자 안에서 위치를 직접 지정 (피그마: Absolute position과 비슷) */
+  right: 0; /* 기준 상자의 오른쪽 끝에 붙임 */
+  top: auto; /* 위쪽 위치 지정을 기본값으로 돌림 */
+  bottom: 0; /* 기준 상자의 아래쪽 끝에 붙임 */
+  width: 32px; /* 너비를 32px로 지정 (피그마: W) */
+  height: 32px; /* 높이를 32px로 지정 (피그마: H) */
+  margin: 0; /* 바깥 여백을 0로 지정 */
+}
+/* HTML 관계 · 위치에 따라 관계가 달라짐. 부모 .swiper-button-prev / 자식 .icon-pg-chevron-xs.lt / 형제 없음 또는 부모 .swiper-button-next / 자식 .icon-pg-chevron-xs.rt / 형제 없음 */
+.sw-ongoing-event button {
+  width: 32px; /* 너비를 32px로 지정 (피그마: W) */
+  height: 32px; /* 높이를 32px로 지정 (피그마: H) */
+  border: 1px solid #949499; /* 테두리를 그음 (피그마: Stroke) */
+  border-radius: var(--radius-full); /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  background-color: var(--color-white); /* 배경색을 공통 값으로 지정 (피그마: Fill) */
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  align-items: center; /* 자식 요소를 세로 가운데에 맞춤 (피그마: Auto Layout - 세로 가운데) */
+  justify-content: center; /* 자식 요소를 가로 가운데에 맞춤 (피그마: Auto Layout - 가로 가운데) */
+}
+/* HTML 관계 · 부모 .btn-pg-icon-full-xs / 자식 svg / 형제 없음 */
+.sw-ongoing-event button span {
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  align-items: center; /* 자식 요소를 세로 가운데에 맞춤 (피그마: Auto Layout - 세로 가운데) */
+  justify-content: center; /* 자식 요소를 가로 가운데에 맞춤 (피그마: Auto Layout - 가로 가운데) */
+  width: 16px; /* 너비를 16px로 지정 (피그마: W) */
+  height: 16px; /* 높이를 16px로 지정 (피그마: H) */
+}
+/* HTML 관계 · 위치에 따라 관계가 달라짐. 부모 .icon-pg-chevron-xs.lt / 자식 path / 형제 없음 또는 부모 .icon-pg-chevron-xs.rt / 자식 path / 형제 없음 */
+.sw-ongoing-event button span svg {
+  width: 14px; /* 너비를 14px로 지정 (피그마: W) */
+  height: 14px; /* 높이를 14px로 지정 (피그마: H) */
+}
+/* HTML 관계 · 부모 svg / 자식 없음 / 형제 없음 */
+.sw-ongoing-event button span svg path {
+  stroke-width: var(--stroke-slide-nav); /* SVG 도형의 선 굵기를 공통 값으로 지정 (피그마: Stroke weight) */
+}
+/* HTML 관계 · 부모 .btn-pg-icon-full-xs / 자식 svg / 형제 없음 */
+.sw-ongoing-event button span.lt {
+  transform: rotate(90deg); /* 화살표를 90deg 돌림 (피그마: Rotation) */
+}
+/* HTML 관계 · 부모 .btn-pg-icon-full-xs / 자식 svg / 형제 없음 */
+.sw-ongoing-event button span.rt {
+  transform: rotate(-90deg); /* 화살표를 -90deg 돌림 (피그마: Rotation) */
+}
+/* HTML 관계 · 부모 .sw-ongoing-event / 자식 .pagination-fraction, .swiper-pagination / 형제 .swiper-wrapper, .swiper-button-prev, .swiper-button-next */
+.sw-ongoing-event .pagination-progress {
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  align-items: center; /* 자식 요소를 세로 가운데에 맞춤 (피그마: Auto Layout - 세로 가운데) */
+  gap: var(--space-3); /* 자식 사이 간격을 공통 값으로 지정 (피그마: Auto Layout - Gap) */
+  height: 29px; /* 높이를 29px로 지정 (피그마: H) */
+  margin-top: 29px; /* 위쪽 바깥 여백을 29px로 지정 */
+}
+/* HTML 관계 · 부모 .pagination-progress / 자식 strong, span / 형제 .swiper-pagination */
+.sw-ongoing-event .pagination-progress .pagination-fraction {
+  display: flex; /* 자식 요소를 가로로 나란히 놓음 (피그마: 가로 Auto Layout과 비슷) */
+  background-color: #333; /* 배경색을 #333로 지정 (피그마: Fill) */
+  border-radius: var(--radius-full); /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  padding: 0 9px; /* 안쪽 여백을 0 9px로 지정 (피그마: Padding) */
+  font-size: 15px; /* 글자 크기를 15px로 지정 (피그마: Font size) */
+  font-weight: var(--fw-semibold); /* 글자 굵기를 공통 값으로 지정 (피그마: Font weight) */
+  line-height: 29px; /* 한 줄의 높이를 29px로 지정 (피그마: Line height) */
+  letter-spacing: normal; /* 글자 사이 간격을 글꼴 기본값으로 맞춤 */
+  text-align: center; /* 글자를 가운데에 맞춤 (피그마: 텍스트 정렬) */
+  color: #8e8e8e; /* 글자색을 #8e8e8e로 지정 (피그마: Text fill) */
+}
+/* HTML 관계 · 부모 .pagination-fraction / 자식 없음 / 형제 span */
+.sw-ongoing-event .pagination-progress .pagination-fraction strong {
+  color: var(--color-white); /* 글자색을 공통 값으로 지정 (피그마: Text fill) */
+  padding-right: 3px; /* 오른쪽 안쪽 여백을 3px로 지정 (피그마: Padding) */
+}
+/* HTML 관계 · 부모 .pagination-fraction / 자식 없음 / 형제 strong */
+.sw-ongoing-event .pagination-progress .pagination-fraction span {
+  color: #d6d6e2; /* 글자색을 #d6d6e2로 지정 (피그마: Text fill) */
+  padding-left: 3px; /* 왼쪽 안쪽 여백을 3px로 지정 (피그마: Padding) */
+}
+/* HTML 관계 · 부모 .pagination-progress / 자식 없음 / 형제 .pagination-fraction */
+.sw-ongoing-event .pagination-progress .swiper-pagination {
+  width: 120px; /* 너비를 120px로 지정 (피그마: W) */
+  height: 6px; /* 높이를 6px로 지정 (피그마: H) */
+  background-color: #eaeaea; /* 배경색을 #eaeaea로 지정 (피그마: Fill) */
+  border-radius: var(--radius-full); /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+  position: relative; /* 안쪽 요소를 배치할 때 이 상자를 기준으로 삼음 */
+  overflow: hidden; /* 상자 밖으로 넘치는 부분을 숨김 (피그마: Clip content) */
+}
+/* HTML 관계 · HTML의 .swiper-pagination은 비어 있음. Swiper가 진행 막대를 만들면 부모는 .swiper-pagination, 자식과 형제는 없음 */
+.sw-ongoing-event
+  .pagination-progress
+  .swiper-pagination
+  .swiper-pagination-progressbar-fill {
+  background-color: #474747; /* 배경색을 #474747로 지정 (피그마: Fill) */
+  border-radius: var(--radius-full); /* 모서리를 둥글게 만듦 (피그마: Corner radius) */
+}
+
+/* 이벤트 영역 (docs/reference/event.md) — 선택자만 미리 적어 둠 */
+/* HTML 관계 · 부모 .main / 자식 h3, .sw-main-event, .more-view / 형제 .hero-sec, .main-quick-nav, .ai-digest, .promo-banner, .healing-travel, .trend-travel, .ongoing-event, section 2개 */
+.main-event {
+  position: relative; /* 안쪽 요소를 배치할 때 이 상자를 기준으로 삼음 */
+  width: 100%; /* 너비를 부모 상자에 맞춤 (피그마: Fill container와 비슷) */
+  max-width: 1304px; /* 최대 너비를 1304px로 지정 (피그마: Max width) */
+  margin: var(--space-section) auto 0; /* 좌우 바깥 여백을 같게 해서 가운데에 놓음 / 위쪽 여백도 지정 */
+  border-top: 1px solid var(--color-gray-10); /* 위쪽 테두리를 그음 (피그마: Stroke) */
+  padding-top: var(--space-section); /* 위쪽 안쪽 여백을 공통 값으로 지정 (피그마: Padding) */
+}
+/* HTML 관계 · 부모 .main-event / 자식 없음 / 형제 .sw-main-event, .more-view */
+.main-event h3 {
+  margin: 0 var(--space-3); /* 바깥 여백을 0 var(--space-3)로 지정 */
+  font-size: var(--fs-section); /* 글자 크기를 공통 값으로 지정 (피그마: Font size) */
+  font-weight: var(--fw-extrabold); /* 글자 굵기를 공통 값으로 지정 (피그마: Font weight) */
+  line-height: var(--lh-tight); /* 제목의 한 줄 높이를 글자 크기의 1.2배로 맞춤 (피그마: Line height) */
+  letter-spacing: var(--ls-base); /* 제목의 글자 사이를 글자 크기의 2%만큼 좁힘 (피그마: Letter spacing) */
+}
+/* 더보기 모양은 components.css — 여기는 위치만 */
+/* HTML 관계 · 부모 .main-event / 자식 .icon-pg-chevron-md.rt / 형제 h3, .sw-main-event */
+.main-event .more-view {
+  position: absolute; /* 기준 상자 안에서 위치를 직접 지정 (피그마: Absolute position과 비슷) */
+  right: var(--space-3); /* 기준 상자의 오른쪽 끝에서 공통 간격만큼 떨어뜨림 */
+  top: 77px; /* 기준 상자의 위쪽 끝에서 77px 떨어뜨림 */
+}
+/* HTML 관계 · 부모 .more-view / 자식 svg / 형제 없음 */
+.main-event .more-view span {
+}
+/* HTML 관계 · 부모 .icon-pg-chevron-md.rt / 자식 path / 형제 없음 */
+.main-event .more-view span svg {
+}
+/* HTML 관계 · 부모 svg / 자식 없음 / 형제 없음 */
+.main-event .more-view span svg path {
+}
+/* HTML 관계 · 부모 .more-view / 자식 svg / 형제 없음 */
+.main-event .more-view span.rt {
+}
+
+
+/* HTML 관계 · 부모 .main-event / 자식 .swiper-wrapper, .swiper-button-prev, .swiper-button-next, .pagination-progress / 형제 h3, .more-view */
+.sw-main-event {
+}
+/* HTML 관계 · 부모 .swiper-wrapper / 자식 .card.card-boxed / 형제 .swiper-slide 9개 */
+.sw-main-event .swiper-slide {
+}
+/* HTML 관계 · 부모 .swiper-slide / 자식 .card-img, .card-title, .card-date / 형제 없음 */
+.sw-main-event .swiper-slide a {
+}
+/* HTML 관계 · 부모 .swiper-slide / 자식 .card-img, .card-title, .card-date / 형제 없음 / 마우스를 올린 a에 적용 */
+.sw-main-event .swiper-slide a:hover {
+}
+/* HTML 관계 · 현재 선택자에 해당하는 요소 없음. HTML에는 .card-img 안의 img와 em.card-badge가 있음 */
+.sw-main-event .swiper-slide a .event-img {
+}
+/* HTML 관계 · 현재 선택자에 해당하는 요소 없음. HTML에는 .card-img 안의 img와 em.card-badge가 있음 */
+.sw-main-event .swiper-slide a .event-img img {
+}
+/* HTML 관계 · 현재 선택자에 해당하는 요소 없음. HTML에는 .card-img 안의 img와 em.card-badge가 있음 */
+.sw-main-event .swiper-slide a .event-img em {
+}
+/* HTML 관계 · 현재 선택자에 해당하는 요소 없음. HTML에는 .card-img 안의 img와 em.card-badge가 있음 */
+.sw-main-event .swiper-slide a .event-img em.is-winner {
+}
+/* HTML 관계 · 부모 .card.card-boxed / 자식 없음 / 형제 .card-img, .card-date */
+.sw-main-event .swiper-slide a strong {
+}
+/* HTML 관계 · 현재 선택자에 해당하는 요소 없음. HTML에는 a 안의 .card-date가 있음 */
+.sw-main-event .swiper-slide a .date {
+}
+
+
+/* HTML 관계 · 부모 .sw-main-event / 자식 .btn-pg-icon-full-xs / 형제 .swiper-wrapper, .swiper-button-next, .pagination-progress */
+.sw-main-event .swiper-button-prev {
+}
+/* HTML 관계 · 부모 .sw-main-event / 자식 .btn-pg-icon-full-xs / 형제 .swiper-wrapper, .swiper-button-prev, .pagination-progress */
+.sw-main-event .swiper-button-next {
+}
+/* HTML 관계 · 위치에 따라 관계가 달라짐. 부모 .swiper-button-prev / 자식 .icon-pg-chevron-xs.lt / 형제 없음 또는 부모 .swiper-button-next / 자식 .icon-pg-chevron-xs.rt / 형제 없음 */
+.sw-main-event button {
+}
+/* HTML 관계 · 부모 .btn-pg-icon-full-xs / 자식 svg / 형제 없음 */
+.sw-main-event button span {
+}
+/* HTML 관계 · 위치에 따라 관계가 달라짐. 부모 .icon-pg-chevron-xs.lt / 자식 path / 형제 없음 또는 부모 .icon-pg-chevron-xs.rt / 자식 path / 형제 없음 */
+.sw-main-event button span svg {
+}
+/* HTML 관계 · 부모 svg / 자식 없음 / 형제 없음 */
+.sw-main-event button span svg path {
+}
+/* HTML 관계 · 부모 .btn-pg-icon-full-xs / 자식 svg / 형제 없음 */
+.sw-main-event button span.lt {
+}
+/* HTML 관계 · 부모 .btn-pg-icon-full-xs / 자식 svg / 형제 없음 */
+.sw-main-event button span.rt {
+}
+/* HTML 관계 · 부모 .sw-main-event / 자식 .pagination-fraction, .swiper-pagination / 형제 .swiper-wrapper, .swiper-button-prev, .swiper-button-next */
+.sw-main-event .pagination-progress {
+}
+/* HTML 관계 · 부모 .pagination-progress / 자식 strong, span / 형제 .swiper-pagination */
+.sw-main-event .pagination-progress .pagination-fraction {
+}
+/* HTML 관계 · 부모 .pagination-fraction / 자식 없음 / 형제 span */
+.sw-main-event .pagination-progress .pagination-fraction strong {
+}
+/* HTML 관계 · 부모 .pagination-fraction / 자식 없음 / 형제 strong */
+.sw-main-event .pagination-progress .pagination-fraction span {
+}
+/* HTML 관계 · 부모 .pagination-progress / 자식 없음 / 형제 .pagination-fraction */
+.sw-main-event .pagination-progress .swiper-pagination {
+}
+/* HTML 관계 · HTML의 .swiper-pagination은 비어 있음. Swiper가 진행 막대를 만들면 부모는 .swiper-pagination, 자식과 형제는 없음 */
+.sw-main-event
+  .pagination-progress
+  .swiper-pagination
+  .swiper-pagination-progressbar-fill {
+}
 /* main styling end */
 
 /* ========================================

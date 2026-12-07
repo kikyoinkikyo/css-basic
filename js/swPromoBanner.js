@@ -23,7 +23,7 @@ stopPlayBtn.addEventListener("click", () => {
     stop.style.display = "none";
     play.style.display = "block";
   } else {
-    // 멈춰 있음 -> 다시 시작
+    // 멈추 있음 -> 다시 시작
     swPromoBannerSwiper.autoplay.start();
     stop.style.display = "block";
     play.style.display = "none";
