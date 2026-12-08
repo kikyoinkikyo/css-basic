@@ -58,12 +58,6 @@ button:focus-visible {
   width: 100%;
 }
 
-/* Swiper navigation button svg 컬러 초기화 */
-.swiper-button-prev svg,
-.swiper-button-next svg {
-  fill: none;
-}
-
 /* header styling start */
 .header {
   position: fixed;
@@ -328,7 +322,7 @@ button:focus-visible {
   width: 100%;
   max-width: var(--layout-max);
   margin: 62px auto 0;
-  padding-bottom: 72px;
+  padding-bottom: var(--space-section);
 }
 .main-quick-nav h3 {
   font-size: var(--fs-section);
@@ -489,7 +483,7 @@ button:focus-visible {
   box-sizing: content-box;
   margin-top: 20px;
   padding-top: 17px;
-  border-top: 1px solid #e9e9f4;
+  border-top: 1px solid var(--color-gray-10);
   color: var(--color-gray-70);
   height: 144px;
   display: -webkit-box;
@@ -539,60 +533,27 @@ button:focus-visible {
   max-width: var(--layout-max);
   transform: translateX(-50%);
   z-index: 5;
+  --btn-size: 40px; /* AI 버튼만 40px — 버튼 부품(components.css)이 이 값을 읽어요 */
 }
 .sw-ai .page-btn .swiper-button-prev {
   position: absolute;
   left: 0;
   top: 0;
-  width: 40px;
-  height: 40px;
-  border-radius: var(--radius-full);
-  background-color: var(--color-white);
-  border: 1px solid #949499;
+  width: var(--btn-size);
+  height: var(--btn-size);
   transform: translate(-50%, -50%);
 }
 .sw-ai .page-btn .swiper-button-next {
   position: absolute;
   right: 0;
   top: 0;
-  width: 40px;
-  height: 40px;
-  border-radius: var(--radius-full);
-  background-color: var(--color-white);
-  border: 1px solid #949499;
+  width: var(--btn-size);
+  height: var(--btn-size);
   transform: translate(50%, -50%);
-}
-.sw-ai .page-btn button {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.sw-ai .page-btn button span {
-  width: 16px;
-  height: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.sw-ai .page-btn button span.lt {
-  transform: rotate(90deg);
-}
-.sw-ai .page-btn button span.rt {
-  transform: rotate(-90deg);
-}
-.sw-ai .page-btn button span svg {
-  width: 14px;
-  height: 14px;
-}
-.sw-ai .page-btn button span svg path {
-  stroke: #3d3d43;
-  stroke-width: var(--stroke-slide-nav);
 }
 
 .promo-banner {
-  margin: 72px 0 0;
+  margin: var(--space-section) 0 0;
 }
 .sw-promo-banner a {
   position: relative;
@@ -664,7 +625,7 @@ button:focus-visible {
   background-color: rgba(0, 0, 0, 0.5);
   font-size: 12px;
   font-weight: 700;
-  color: #d6d6e2;
+  color: var(--color-gray-30);
 }
 .sw-promo-banner .page-btn .swiper-pagination .swiper-pagination-current {
   color: var(--color-white);
@@ -709,7 +670,7 @@ button:focus-visible {
   width: 100%;
   max-width: var(--layout-max);
   margin: 0 auto;
-  padding: 72px 0 0;
+  padding: var(--space-section) 0 0;
 }
 .healing-travel h3 {
   font-size: var(--fs-section);
@@ -810,13 +771,7 @@ button:focus-visible {
   padding: 0 88px;
   margin-top: 24px;
 }
-.sw-healing-travel .page-btn button {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+/* 버튼 모양·아이콘은 components.css (.btn-pg-icon-full-xs) — 여기는 위치만 */
 .sw-healing-travel .page-btn .swiper-button-prev {
   position: absolute;
   left: 0;
@@ -824,9 +779,6 @@ button:focus-visible {
   margin: 0;
   width: 32px;
   height: 32px;
-  border-radius: var(--radius-full);
-  background-color: var(--color-white);
-  border: 1px solid #949499;
 }
 .sw-healing-travel .page-btn .swiper-button-next {
   position: absolute;
@@ -835,33 +787,6 @@ button:focus-visible {
   margin: 0;
   width: 32px;
   height: 32px;
-  border-radius: var(--radius-full);
-  background-color: var(--color-white);
-  border: 1px solid #949499;
-}
-.sw-healing-travel .page-btn .swiper-button-prev .lt {
-  transform: rotate(90deg);
-}
-.sw-healing-travel .page-btn .swiper-button-next .rt {
-  transform: rotate(-90deg);
-}
-.sw-healing-travel .page-btn .swiper-button-prev span,
-.sw-healing-travel .page-btn .swiper-button-next span {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 16px;
-  height: 16px;
-}
-.sw-healing-travel .page-btn .swiper-button-prev span svg,
-.sw-healing-travel .page-btn .swiper-button-next span svg {
-  width: 100%;
-  height: 100%;
-}
-.sw-healing-travel .page-btn .swiper-button-prev span svg path,
-.sw-healing-travel .page-btn .swiper-button-next span svg path {
-  stroke: #3d3d43;
-  stroke-width: var(--stroke-slide-nav);
 }
 .sw-healing-travel .page-btn .swiper-pagination {
   position: static;
@@ -882,13 +807,13 @@ button:focus-visible {
   width: 16px;
   height: 8px;
   border-radius: 50px;
-  background-color: #3d3d43;
+  background-color: var(--color-gray-80);
 }
 
 .trend-travel {
   position: relative;
   text-align: center;
-  margin: 72px 0 0;
+  margin: var(--space-section) 0 0;
 }
 .trend-travel .bg {
   position: absolute;
@@ -957,7 +882,7 @@ button:focus-visible {
   font-size: var(--fs-lg);
   font-weight: var(--fw-semibold);
   letter-spacing: var(--ls-base);
-  color: #3d3d43;
+  color: var(--color-gray-80);
   max-height: 60px;
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -992,88 +917,15 @@ button:focus-visible {
   height: 32px;
   margin: 0;
 }
-.sw-trend-travel .page-btn button {
-  width: 32px;
-  height: 32px;
-  border: 1px solid #949499;
-  border-radius: var(--radius-full);
-  background-color: var(--color-white);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.sw-trend-travel .page-btn button span {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 16px;
-  height: 16px;
-}
-.sw-trend-travel .page-btn button span svg {
-  width: 14px;
-  height: 14px;
-}
-.sw-trend-travel .page-btn button span svg path {
-  stroke-width: var(--stroke-slide-nav);
-}
-.sw-trend-travel .page-btn button span.lt {
-  transform: rotate(90deg);
-}
-.sw-trend-travel .page-btn button span.rt {
-  transform: rotate(-90deg);
-}
-
-.sw-trend-travel .page-btn .pagination-progress {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  height: 29px;
-  margin-top: 29px;
-}
-.sw-trend-travel .page-btn .pagination-progress .pagination-fraction {
-  display: flex;
-  background-color: #333;
-  border-radius: var(--radius-full);
-  padding: 0 9px;
-  font-size: 15px;
-  font-weight: var(--fw-semibold);
-  line-height: 29px;
-  letter-spacing: normal;
-  text-align: center;
-  color: #8e8e8e;
-}
-.sw-trend-travel .page-btn .pagination-progress .pagination-fraction strong {
-  color: var(--color-white);
-  padding-right: 3px;
-}
-.sw-trend-travel .page-btn .pagination-progress .pagination-fraction span {
-  color: #d6d6e2;
-  padding-left: 3px;
-}
-.sw-trend-travel .page-btn .pagination-progress .swiper-pagination {
-  width: 120px;
-  height: 6px;
-  background-color: #eaeaea;
-  border-radius: var(--radius-full);
-  position: relative;
-  overflow: hidden;
-}
-.sw-trend-travel
-  .page-btn
-  .pagination-progress
-  .swiper-pagination
-  .swiper-pagination-progressbar-fill {
-  background-color: #474747;
-  border-radius: var(--radius-full);
-}
+/* 버튼 모양·아이콘, 숫자·진행 막대는 components.css */
 
 .ongoing-event {
   position: relative;
   width: 100%;
   max-width: var(--layout-max);
-  margin: 72px auto 0;
-  padding-top: 72px;
-  border-top: 1px solid #e9e9f4;
+  margin: var(--space-section) auto 0;
+  padding-top: var(--space-section);
+  border-top: 1px solid var(--color-gray-10);
 }
 .ongoing-event h3 {
   font-size: var(--fs-section);
@@ -1085,77 +937,20 @@ button:focus-visible {
   font-weight: var(--fw-extrabold);
 }
 
+/* 더보기 모양은 components.css (.more-view) — 여기는 위치만 */
 .ongoing-event .more-view {
   position: absolute;
   right: 0;
   top: 77px;
-  display: flex;
-  align-items: center;
-  gap: var(--space-1);
-  font-size: 18px;
-  font-weight: var(--fw-semibold);
-  line-height: 24px;
-  letter-spacing: normal;
-  color: #717171;
-}
-.ongoing-event .more-view span {
-  width: 20px;
-  height: 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.ongoing-event .more-view span svg {
-  width: 100%;
-  height: 100%;
-}
-.ongoing-event .more-view span svg path {
-  stroke: #71717c;
-  stroke-width: 2.3px;
-}
-.ongoing-event .more-view span.rt {
-  transform: rotate(-90deg);
 }
 
 .sw-ongoing-event {
   position: static;
 }
+/* 카드 모양은 components.css (.card) — 여기는 슬라이드 너비와 사진 높이만 */
 .sw-ongoing-event .swiper-slide {
   width: 302px;
-  text-align: left;
-}
-.sw-ongoing-event .swiper-slide a {
-  position: relative;
-  display: block;
-  width: 100%;
-}
-.sw-ongoing-event .swiper-slide a .event-img {
-  display: block;
-  width: 100%;
-  height: 426px;
-  border-radius: 6px;
-  overflow: hidden;
-}
-.sw-ongoing-event .swiper-slide a .event-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.sw-ongoing-event .swiper-slide a strong {
-  display: block;
-  margin: 13px 0 8px;
-  font-size: var(--fs-lg);
-  font-weight: var(--fw-semibold);
-  line-height: 1.4;
-  letter-spacing: var(--ls-base);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.sw-ongoing-event .swiper-slide a .date {
-  display: block;
-  line-height: 1;
-  color: #58585f;
+  --card-img-h: 426px;
 }
 
 .sw-ongoing-event .swiper-button-prev {
@@ -1177,78 +972,7 @@ button:focus-visible {
   height: 32px;
   margin: 0;
 }
-.sw-ongoing-event button {
-  width: 32px;
-  height: 32px;
-  border: 1px solid #949499;
-  border-radius: var(--radius-full);
-  background-color: var(--color-white);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.sw-ongoing-event button span {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 16px;
-  height: 16px;
-}
-.sw-ongoing-event button span svg {
-  width: 14px;
-  height: 14px;
-}
-.sw-ongoing-event button span svg path {
-  stroke-width: var(--stroke-slide-nav);
-}
-.sw-ongoing-event button span.lt {
-  transform: rotate(90deg);
-}
-.sw-ongoing-event button span.rt {
-  transform: rotate(-90deg);
-}
-.sw-ongoing-event .pagination-progress {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  height: 29px;
-  margin-top: 29px;
-}
-.sw-ongoing-event .pagination-progress .pagination-fraction {
-  display: flex;
-  background-color: #333;
-  border-radius: var(--radius-full);
-  padding: 0 9px;
-  font-size: 15px;
-  font-weight: var(--fw-semibold);
-  line-height: 29px;
-  letter-spacing: normal;
-  text-align: center;
-  color: #8e8e8e;
-}
-.sw-ongoing-event .pagination-progress .pagination-fraction strong {
-  color: var(--color-white);
-  padding-right: 3px;
-}
-.sw-ongoing-event .pagination-progress .pagination-fraction span {
-  color: #d6d6e2;
-  padding-left: 3px;
-}
-.sw-ongoing-event .pagination-progress .swiper-pagination {
-  width: 120px;
-  height: 6px;
-  background-color: #eaeaea;
-  border-radius: var(--radius-full);
-  position: relative;
-  overflow: hidden;
-}
-.sw-ongoing-event
-  .pagination-progress
-  .swiper-pagination
-  .swiper-pagination-progressbar-fill {
-  background-color: #474747;
-  border-radius: var(--radius-full);
-}
+/* 버튼 모양·아이콘, 숫자·진행 막대는 components.css */
 
 /* 이벤트 영역 (docs/reference/event.md) — 선택자만 미리 적어 둠 */
 .main-event {
@@ -1263,7 +987,7 @@ button:focus-visible {
   margin: 0 var(--space-3);
   font-size: var(--fs-section);
   font-weight: var(--fw-extrabold);
-  line-height: var(--lh-tight);
+  line-height: var(--lh-title);
   letter-spacing: var(--ls-base);
 }
 /* 더보기 모양은 components.css — 여기는 위치만 */
@@ -1272,68 +996,176 @@ button:focus-visible {
   right: var(--space-3);
   top: 77px;
 }
-.main-event .more-view span {
-}
-.main-event .more-view span svg {
-}
-.main-event .more-view span svg path {
-}
-.main-event .more-view span.rt {
-}
-
 
 .sw-main-event {
+  position: static;
+  padding: 32px 12px 0;
 }
+/* 카드는 components.css (.card) — 흰 상자 모양(.card-boxed)·이름표(.card-badge)도 components.css에서 채워요
+   여기는 사진 높이 변수만 (--card-img-h) */
 .sw-main-event .swiper-slide {
+  --card-img-h: 302px;
 }
-.sw-main-event .swiper-slide a {
-}
-.sw-main-event .swiper-slide a:hover {
-}
-.sw-main-event .swiper-slide a .event-img {
-}
-.sw-main-event .swiper-slide a .event-img img {
-}
-.sw-main-event .swiper-slide a .event-img em {
-}
-.sw-main-event .swiper-slide a .event-img em.is-winner {
-}
-.sw-main-event .swiper-slide a strong {
-}
-.sw-main-event .swiper-slide a .date {
-}
-
-
 .sw-main-event .swiper-button-prev {
+  position: absolute;
+  right: 56px;
+  left: auto;
+  top: auto;
+  bottom: 0;
+  width: 32px;
+  height: 32px;
+  margin: 0;
 }
 .sw-main-event .swiper-button-next {
+  position: absolute;
+  right: 12px;
+  top: auto;
+  bottom: 0;
+  width: 32px;
+  height: 32px;
+  margin: 0;
 }
-.sw-main-event button {
+/* 버튼 모양·아이콘, 숫자·진행 막대는 components.css — 위치만 위 두 규칙에 */
+
+/* 홍보 배너 2 (docs/reference/promo-banner.md "홍보 배너 2") — 선택자만 미리 적어 둠 */
+.promo-banner-box {
+  width: 100%;
+  max-width: var(--layout-max);
+  margin: var(--space-section) auto 0;
 }
-.sw-main-event button span {
+.sw-promo-banner-box {
 }
-.sw-main-event button span svg {
+.sw-promo-banner-box .swiper-slide a {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 160px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  text-align: left;
 }
-.sw-main-event button span svg path {
+.sw-promo-banner-box .swiper-slide a .banner-img {
+  position: absolute;
+  right: 200px;
+  top: 0;
+  width: 314px;
+  height: 160px;
 }
-.sw-main-event button span.lt {
+.sw-promo-banner-box .swiper-slide a .banner-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
-.sw-main-event button span.rt {
+.sw-promo-banner-box .swiper-slide a .cont {
+  position: absolute;
+  left: 200px;
+  right: 604px;
+  top: 50%;
+  transform: translateY(-50%);
 }
-.sw-main-event .pagination-progress {
+.sw-promo-banner-box .swiper-slide a .cont strong {
+  display: block;
+  font-size: 24px;
+  font-weight: var(--fw-extrabold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-base);
 }
-.sw-main-event .pagination-progress .pagination-fraction {
+.sw-promo-banner-box .swiper-slide a .cont p {
+  margin-top: 9px;
+  font-size: 18px;
+  line-height: var(--lh-title);
+  letter-spacing: var(--ls-base);
 }
-.sw-main-event .pagination-progress .pagination-fraction strong {
+
+/* 점 + 정지/재생 버튼 */
+.sw-promo-banner-box .page-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  margin-top: 24px;
+  padding-bottom: 1px;
 }
-.sw-main-event .pagination-progress .pagination-fraction span {
+.sw-promo-banner-box .page-btn .swiper-pagination {
+  position: static;
+  width: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
 }
-.sw-main-event .pagination-progress .swiper-pagination {
+.sw-promo-banner-box .page-btn .swiper-pagination .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: #8e8e8e;
+  opacity: 1;
+  margin: 0;
 }
-.sw-main-event
-  .pagination-progress
+.sw-promo-banner-box
+  .page-btn
   .swiper-pagination
-  .swiper-pagination-progressbar-fill {
+  .swiper-pagination-bullet-active {
+  width: 16px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-gray-80);
+}
+.sw-promo-banner-box .page-btn .rolling {
+  height: 28px;
+}
+.sw-promo-banner-box .page-btn .rolling .icon-pg-play {
+}
+.sw-promo-banner-box .page-btn .rolling .icon-pg-play > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-white);
+}
+.sw-promo-banner-box .page-btn .rolling .icon-pg-play:hover > span {
+  background-color: var(--color-gray-05);
+}
+.sw-promo-banner-box .page-btn .rolling .icon-pg-play > span > span {
+  display: inline-flex;
+  align-items: center;
+  width: 16px;
+  height: 16px;
+}
+.sw-promo-banner-box .page-btn .rolling .icon-pg-play svg {
+  width: 100%;
+  height: 100%;
+}
+.sw-promo-banner-box .page-btn .rolling .icon-pg-play > span.play {
+  display: none;
+}
+
+/* 여행 소식 (docs/reference/news.md) — 선택자만 미리 적어 둠 */
+.travel-news {
+}
+.travel-news h3 {
+}
+/* 더보기 모양은 components.css — 여기는 위치만 */
+.travel-news .more-view {
+}
+.travel-news .news-list {
+}
+.travel-news .news-list li {
+}
+.travel-news .news-list li a {
+}
+.travel-news .news-list li a:hover {
+}
+.travel-news .news-list li .news-label {
+}
+.travel-news .news-list li strong {
+}
+.travel-news .news-list li .news-date {
+}
+.travel-news .news-list li .icon-pin-md {
+}
+.travel-news .news-list li .icon-pin-md svg {
+}
+.travel-news .news-list li .icon-pin-md svg path {
 }
 /* main styling end */
 

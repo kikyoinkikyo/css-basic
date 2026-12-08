@@ -32,6 +32,8 @@
     <script src="js/swHealingTravel.js" defer></script>
     <script src="js/swTrendTravel.js" defer></script>
     <script src="js/swOngoingEvent.js" defer></script>
+    <script src="js/swMainEvent.js" defer></script>
+    <script src="js/swPromoBannerBox.js" defer></script>
   </head>
   <body>
     <div class="wrap">
@@ -1825,7 +1827,9 @@
                       alt="오슬로우 빈티지 크리스마스 마켓"
                     />
                   </span>
-                  <strong class="card-title">오슬로우 빈티지 크리스마스 마켓</strong>
+                  <strong class="card-title"
+                    >오슬로우 빈티지 크리스마스 마켓</strong
+                  >
                   <span class="card-date">2026. 12. 4. ~ 2026. 12. 20.</span>
                 </a>
               </div>
@@ -1838,7 +1842,9 @@
                       alt="강남아이즈 미디어 윈터페스타"
                     />
                   </span>
-                  <strong class="card-title">강남아이즈 미디어 윈터페스타</strong>
+                  <strong class="card-title"
+                    >강남아이즈 미디어 윈터페스타</strong
+                  >
                   <span class="card-date">2026. 12. 3. ~ 2026. 12. 27.</span>
                 </a>
               </div>
@@ -1851,7 +1857,9 @@
                       alt="2026 럭키칠곡 크리스마스 마켓"
                     />
                   </span>
-                  <strong class="card-title">2026 럭키칠곡 크리스마스 마켓</strong>
+                  <strong class="card-title"
+                    >2026 럭키칠곡 크리스마스 마켓</strong
+                  >
                   <span class="card-date">2026. 12. 1. ~ 2027. 1. 10.</span>
                 </a>
               </div>
@@ -1864,7 +1872,9 @@
                       alt="2026 강릉 로컬 푸드 팝업스토어"
                     />
                   </span>
-                  <strong class="card-title">2026 강릉 로컬 푸드 팝업스토어</strong>
+                  <strong class="card-title"
+                    >2026 강릉 로컬 푸드 팝업스토어</strong
+                  >
                   <span class="card-date">2026. 12. 1. ~ 2026. 12. 27.</span>
                 </a>
               </div>
@@ -1903,7 +1913,9 @@
                       alt="크리스마스 빌리지 부산 2026"
                     />
                   </span>
-                  <strong class="card-title">크리스마스 빌리지 부산 2026</strong>
+                  <strong class="card-title"
+                    >크리스마스 빌리지 부산 2026</strong
+                  >
                   <span class="card-date">2026. 11. 26. ~ 2026. 12. 25.</span>
                 </a>
               </div>
@@ -1916,7 +1928,9 @@
                       alt="20세기 사진 거장전 - 빛, 시간을 멈추다"
                     />
                   </span>
-                  <strong class="card-title">20세기 사진 거장전 - 빛, 시간을 멈추다</strong>
+                  <strong class="card-title"
+                    >20세기 사진 거장전 - 빛, 시간을 멈추다</strong
+                  >
                   <span class="card-date">2026. 11. 20. ~ 2027. 3. 28.</span>
                 </a>
               </div>
@@ -1929,7 +1943,9 @@
                       alt="쿼드, 연극의 질문들：〈화염〉"
                     />
                   </span>
-                  <strong class="card-title">쿼드, 연극의 질문들：〈화염〉</strong>
+                  <strong class="card-title"
+                    >쿼드, 연극의 질문들：〈화염〉</strong
+                  >
                   <span class="card-date">2026. 11. 14. ~ 2026. 12. 6.</span>
                 </a>
               </div>
@@ -2057,7 +2073,9 @@
                     />
                     <em class="card-badge">진행중</em>
                   </span>
-                  <strong class="card-title">한국의료비즈니스센터 가입 이벤트</strong>
+                  <strong class="card-title"
+                    >한국의료비즈니스센터 가입 이벤트</strong
+                  >
                   <span class="card-date">2026. 11. 26. ~ 2026. 12. 18.</span>
                 </a>
               </div>
@@ -2071,7 +2089,9 @@
                     />
                     <em class="card-badge">진행중</em>
                   </span>
-                  <strong class="card-title">야간관광 테마관 운영 만족도 조사</strong>
+                  <strong class="card-title"
+                    >야간관광 테마관 운영 만족도 조사</strong
+                  >
                   <span class="card-date">2026. 11. 25. ~ 2026. 12. 8.</span>
                 </a>
               </div>
@@ -2133,7 +2153,9 @@
                     />
                     <em class="card-badge is-winner">당첨자 발표</em>
                   </span>
-                  <strong class="card-title">DMZ 평화관광 테마관 운영 만족도 조사</strong>
+                  <strong class="card-title"
+                    >DMZ 평화관광 테마관 운영 만족도 조사</strong
+                  >
                   <span class="card-date">2026. 11. 12. ~ 2026. 12. 1.</span>
                 </a>
               </div>
@@ -2232,43 +2254,258 @@
           </a>
         </section>
 
-        <!-- 홍보 배너 영역 2 -->
-        <section>
-          <!-- swiper slide -->
-          <div></div>
+        <!-- 홍보 배너 영역 2 (2026-12-08 원본 구조 기준, docs/reference/promo-banner.md "홍보 배너 2" 참고)
+             - 배너 1(화면 전체 폭)과 달리 1280 상자 안의 둥근 배너, 점(bullets) 페이지 표시 -->
+        <section class="promo-banner-box">
+          <!-- Swiper 구조(swiper > swiper-wrapper > swiper-slide), 원본 7장 (2026-12-08) -->
+          <div class="swiper sw-promo-banner-box">
+            <div class="swiper-wrapper">
+              <!-- 배너 1 (원본 1) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #ed6628">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_1.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #ffffff"
+                      >대한민국 관광사진전 시선너머</strong
+                    >
+                    <p style="color: #ffffff">
+                      BEYOND THE FRAME : YOUR NEXT KOREA
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 2 (원본 2) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #b4f0f6">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_2.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #3d3d3d"
+                      >배지 모으고 선물 받자💝</strong
+                    >
+                    <p style="color: #3d3d3d">대구석 리워드 서비스, 배지랜드</p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 3 (원본 3) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #784632">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_3.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #ffffff"
+                      >올해 최고의 K-관광마켓은 어디인가요?</strong
+                    >
+                    <p style="color: #ffffff">
+                      당신이 생각하는 올해 최고의 전통시장에 한 표를 보내주세요!
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 4 (원본 4) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #b3f2b3">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_4.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #3d3d3d"
+                      >대한민국 구석구석 Wallpaper</strong
+                    >
+                    <p style="color: #3d3d3d">지금 바로 소장해보세요!</p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 5 (원본 5) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #8fdaff">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_5.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #3d3d3d"
+                      >나를 위한 국내 여행지 추천! AI 콕콕</strong
+                    >
+                    <p style="color: #3d3d3d">
+                      나의 성향에 맞는 숨겨진 국내 여행지들을 만나보세요!
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 6 (원본 6) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #f1e2ff">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_6.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #3d3d3d">여행을 PLAY 하다</strong>
+                    <p style="color: #3d3d3d">소리로 듣는 여행, 오디(Odii)</p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 7 (원본 7) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #1f70ea">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_7.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #ffffff">디지털 관광주민증</strong>
+                    <p style="color: #ffffff">
+                      지역별 명예 주민증 받고 혜택 챙겨 알뜰한 여행 떠나보세요!
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- 점 + 정지/재생 버튼 (점은 Swiper pagination type: bullets가 만들어요) -->
+            <div class="page-btn">
+              <div class="swiper-pagination"></div>
+              <div class="rolling">
+                <button class="icon-pg-play" aria-label="홍보배너 롤링 정지">
+                  <span class="stop">
+                    <span>
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true"
+                      >
+                        <rect
+                          x="5"
+                          y="3"
+                          width="5"
+                          height="18"
+                          rx="2.5"
+                          fill="#3D3D43"
+                        />
+                        <rect
+                          x="14"
+                          y="3"
+                          width="5"
+                          height="18"
+                          rx="2.5"
+                          fill="#3D3D43"
+                        />
+                      </svg>
+                    </span>
+                  </span>
+                  <span class="play">
+                    <span>
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20.2589 10.7397C21.247 11.3156 21.247 12.6844 20.2589 13.2603L7.35603 20.781C6.32416 21.3824 5 20.6741 5 19.5207L5 4.4793C5 3.32588 6.32416 2.61757 7.35604 3.21902L20.2589 10.7397Z"
+                          fill="#3D3D43"
+                        />
+                      </svg>
+                    </span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
         </section>
 
-        <!-- 여행 소식 영역 -->
-        <section>
+        <!-- 여행 소식 영역 (2026-12-08 원본 구조 기준, docs/reference/news.md 참고)
+             - 슬라이드가 아니라 목록(ul) 3칸 -->
+        <section class="travel-news">
           <h3>여행소식</h3>
-          <ul>
+          <ul class="news-list">
+            <!-- 소식 1 (원본 1) — 이름표 배경색은 원본 데이터(style 속성) -->
             <li>
               <a href="#">
-                <em>한국관광공사</em>
-                <strong>
-                  한국관광공사, ‘지역관광 부스터’로 인구감소지역에 활력을 더한다
-                </strong>
-                <span>2026. 10. 15.</span>
+                <em class="news-label" style="background-color: #d0e0f5"
+                  >공지사항</em
+                >
+                <strong
+                  >개인위치정보 처리방침, 위치기반서비스 이용약관 변경
+                  안내</strong
+                >
+                <span class="news-date">2026. 12. 7.</span>
               </a>
-              <span>핀</span>
+              <!-- 핀: 위에 고정된 소식 표시 (원본 .icon_pin_md) -->
+              <span class="icon-pin-md" aria-label="핀">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2.00009 21.9606L7.97581 15.9849M7.97581 15.9849L12.1229 20.0386C12.2611 20.1766 12.431 20.2787 12.6178 20.3358C12.8045 20.393 13.0024 20.4035 13.1942 20.3665C13.3859 20.3294 13.5657 20.246 13.7177 20.1234C13.8697 20.0008 13.9894 19.8429 14.0663 19.6633L16.5278 12.8807C16.5896 12.7364 16.6792 12.6056 16.7916 12.4959C16.904 12.3861 17.0369 12.2997 17.1827 12.2413L21.2491 11.2029C21.4326 11.1294 21.595 11.0116 21.7218 10.8599C21.8486 10.7083 21.9358 10.5275 21.9756 10.3339C22.0154 10.1403 22.0066 9.93979 21.9498 9.75043C21.8931 9.56106 21.7903 9.38871 21.6506 9.24883L14.2985 2.34945C14.1587 2.20977 13.9863 2.10697 13.7969 2.05025C13.6076 1.99353 13.4071 1.98467 13.2135 2.02446C13.0198 2.06426 12.8391 2.15146 12.6874 2.27826C12.5358 2.40506 12.4179 2.5675 12.3445 2.75102L11.0799 6.82755C11.0216 6.97338 10.9351 7.10628 10.8254 7.21866C10.7156 7.33104 10.5849 7.42069 10.4405 7.48249L3.88406 9.93384C3.70452 10.0107 3.54656 10.1304 3.42398 10.2824C3.3014 10.4344 3.21794 10.6142 3.18091 10.8059C3.14389 10.9977 3.15441 11.1956 3.21157 11.3823C3.26872 11.5691 3.37077 11.739 3.50878 11.8771L7.97581 15.9849Z"
+                    stroke="#333333"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
             </li>
+            <!-- 소식 2 (원본 2) — 이름표 배경색은 원본 데이터(style 속성) -->
             <li>
               <a href="#">
-                <em>문화체육관광부</em>
-                <strong>‘대한민국 반값 여행’은 가을에도 계속</strong>
-                <span>2026. 8. 27.</span>
+                <em class="news-label" style="background-color: #d0e0f5"
+                  >한국관광공사</em
+                >
+                <strong
+                  >대한민국 관광사진전 시선너머 BEYOND THE FRAME : YOUR NEXT
+                  KOREA</strong
+                >
+                <span class="news-date">2026. 12. 1.</span>
               </a>
-              <span>핀</span>
             </li>
+            <!-- 소식 3 (원본 3) — 이름표 배경색은 원본 데이터(style 속성) -->
             <li>
               <a href="#">
-                <em>국가유산청</em>
-                <strong>창경궁과 창덕궁의 밤을 잇는 ‘동궐동락’</strong>
-                <span>2026. 10. 22.</span>
+                <em class="news-label" style="background-color: #d0e0f5"
+                  >제주관광공사</em
+                >
+                <strong
+                  >겨울 제주, 바다가 크리스마스 축제장으로 변신한다</strong
+                >
+                <span class="news-date">2026. 12. 4.</span>
               </a>
             </li>
           </ul>
-          <a href="#">더보기</a>
+          <!-- 더보기: 축제·이벤트와 같은 부품 (.more-view, components.css) -->
+          <a href="#" class="more-view" aria-label="여행소식 더보기">
+            더보기
+            <span class="icon-pg-chevron-md rt">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M19 9L12 16L5 9"
+                  stroke="#3D3D43"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+          </a>
         </section>
       </main>
 
@@ -2638,7 +2875,6 @@
         </footer>
       </footer>
     </div>
-
     <!-- modal -->
     <div class="modal">
       <div class="modal-inner">
